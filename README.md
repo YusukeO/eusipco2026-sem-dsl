@@ -7,7 +7,7 @@ Official code and supplementary material for the EUSIPCO 2026 paper:
 > *Hitachi, Ltd. R&D Group, Tokyo, Japan*
 > 34th European Signal Processing Conference (EUSIPCO 2026)
 
-📄 [Paper (PDF)](paper/paper_v12.pdf) · 📚 [BibTeX](#citation) · 🤗 [Pretrained model](#pretrained-checkpoints)
+📄 [Paper (PDF)](paper/paper_v13.pdf) · 📚 [BibTeX](#citation) · 🤗 [Pretrained model](#pretrained-checkpoints)
 
 ---
 
@@ -42,8 +42,8 @@ Mean ± std over executable outputs (957 binary / 1019 raw of 1034 images).
 ├── CITATION.cff
 ├── requirements.txt
 ├── paper/
-│   ├── paper_v12.pdf          # Accepted manuscript
-│   ├── paper_v12.tex          # LaTeX source
+│   ├── paper_v13.pdf          # Accepted manuscript
+│   ├── paper_v13.tex          # LaTeX source
 │   └── references.bib
 ├── configs/
 │   └── qwen3_vl_8b_dsl2_v3_l2_3epoch.yaml   # Main LLaMA-Factory training config
@@ -237,7 +237,7 @@ The bibliographic block above is a **placeholder predicted** from the accepted m
 
 The source code in this repository is released under the [MIT License](LICENSE).
 
-The accepted manuscript (`paper/paper_v12.pdf`) is the **author's accepted version**. The version of record will be published by IEEE/EURASIP and is subject to their copyright terms.
+The accepted manuscript (`paper/paper_v13.pdf`) is the **author's accepted version**. The version of record will be published by IEEE/EURASIP and is subject to their copyright terms.
 
 ---
 
