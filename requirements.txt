@@ -1,0 +1,20 @@
+# Core
+torch>=2.4
+transformers>=4.45
+accelerate>=0.30
+qwen-vl-utils[decord]
+# flash-attn  # recommended on Ampere/Hopper; install per your CUDA version
+
+# Imaging / metrics
+numpy
+pillow
+opencv-python
+scikit-image
+scipy
+matplotlib
+pandas
+tqdm
+pyyaml
+
+# Training (install separately, see README):
+# llamafactory  https://github.com/hiyouga/LLaMA-Factory

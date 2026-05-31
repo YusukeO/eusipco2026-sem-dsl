@@ -1,0 +1,62 @@
+# 2GPU DeepSpeed ZeRO-3 without CPU Offload
+# Pure GPU ZeRO-3 for maximum speed
+# Effective batch size = 1 * 2 GPUs * 4 gradient_accumulation = 8
+
+model_name_or_path: Qwen/Qwen3-VL-8B-Instruct
+
+stage: sft
+do_train: true
+finetuning_type: full
+
+freeze_vision_tower: false
+freeze_multi_modal_projector: false
+
+pure_bf16: false
+gradient_checkpointing: true
+use_llama_pro: false
+use_adam_mini: false
+compute_accuracy: false
+disable_shuffling: false
+plot_loss: true
+include_effective_tokens_per_second: false
+
+dataset: synthetic_sem_alpaca
+dataset_dir: /workspace/binary/data
+template: qwen3_vl_nothink
+
+cutoff_len: 1024
+max_samples: 20
+overwrite_cache: true
+preprocessing_num_workers: 2
+
+output_dir: /workspace/binary/checkpoints/qwen3_vl_2gpu_zero3_no_offload
+logging_steps: 1
+save_steps: 10
+save_strategy: steps
+overwrite_output_dir: true
+
+val_size: 0.0
+eval_steps: 10
+per_device_eval_batch_size: 1
+
+# Conservative batch settings for ZeRO-3
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+learning_rate: 2.0e-5
+num_train_epochs: 0.2
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+warmup_steps: 0
+weight_decay: 0.01
+max_grad_norm: 1.0
+
+bf16: true
+ddp_timeout: 180000000
+
+# DeepSpeed ZeRO-3 without offload
+deepspeed: /workspace/binary/configs/deepspeed_zero3_no_offload.json
+fsdp: null
+
+report_to: []
+logging_dir: null
+push_to_hub: false

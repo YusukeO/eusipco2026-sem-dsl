@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Generated artifacts (kept out of git; reproducible from src/)
+data/
+results/
+checkpoints/
+cache/
+logs/
+*.log
+
+# Large model files
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# LaTeX intermediate
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz

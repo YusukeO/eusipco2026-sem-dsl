@@ -1,0 +1,78 @@
+# =========================
+# Qwen3-VL-8B-Instruct full SFT for image->DSL code
+# Vision encoder (vision_tower) も multi-modal projector も含めて全パラメータ更新する設定
+# =========================
+
+# ---- model ----
+model_name_or_path: Qwen/Qwen3-VL-8B-Instruct
+
+# ---- stage / method ----
+stage: sft                  # supervised fine-tuning
+do_train: true
+finetuning_type: full       # full fine-tuning (LoRA は使わない)
+
+# Vision encoder / projector の freeze 設定
+# デフォルト値 (freeze_vision_tower=True, freeze_multi_modal_projector=True) を明示的に上書き
+freeze_vision_tower: false          # Vision encoder を凍結しない → 学習する
+freeze_multi_modal_projector: false # multi-modal projector も学習する
+
+# その他の fine-tuning 関連オプション（明示）
+pure_bf16: false
+use_llama_pro: false
+use_adam_mini: false
+compute_accuracy: false
+disable_shuffling: false
+plot_loss: true
+include_effective_tokens_per_second: false
+
+# ---- dataset ----
+dataset: synthetic_sem_alpaca
+dataset_dir: external/LLaMA-Factory/data
+template: qwen3_vl_nothink
+
+# テキストシーケンス長（画像に付随する DSL コードがそこまで長くないので 2048 で十分）
+cutoff_len: 2048
+
+# 学習に使う最大サンプル数（prepare_sft_dataset.py 側でも 8000 に切り詰めているが、
+# 念のため LLaMA-Factory 側でも 2000 に制限して「本当に軽い学習」にする）
+max_samples: 2000
+
+overwrite_cache: true
+preprocessing_num_workers: 4
+
+# ---- output & logging ----
+output_dir: checkpoints/qwen3_vl_full_sft
+logging_steps: 10
+save_steps: 500
+save_strategy: steps
+overwrite_output_dir: true
+
+# eval は今回の動作確認では明示的に行わない
+val_size: 0.0
+eval_steps: 500
+per_device_eval_batch_size: 1
+
+# ---- training hyper-params ----
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 2.0e-5
+num_train_epochs: 1.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+warmup_steps: 0
+weight_decay: 0.01
+max_grad_norm: 1.0
+
+# ---- precision / distributed ----
+bf16: true
+ddp_timeout: 180000000
+
+# 単一 GPU (A100 80GB) 前提なので deepspeed / fsdp は使わない
+deepspeed: null
+
+# ---- logging / monitoring ----
+report_to: []
+logging_dir: null
+
+# ---- その他（明示的にデフォルトを指定） ----
+push_to_hub: false

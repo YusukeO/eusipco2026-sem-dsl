@@ -1,0 +1,62 @@
+# 2GPU DDP - Ultra minimal memory configuration
+# Maximum memory optimization for A100 80GB x2
+# Effective batch size = 1 * 2 GPUs * 8 gradient_accumulation = 16
+
+model_name_or_path: Qwen/Qwen3-VL-8B-Instruct
+
+stage: sft
+do_train: true
+finetuning_type: full
+
+freeze_vision_tower: false
+freeze_multi_modal_projector: false
+
+pure_bf16: true
+gradient_checkpointing: true
+use_llama_pro: false
+use_adam_mini: false
+compute_accuracy: false
+disable_shuffling: false
+plot_loss: true
+include_effective_tokens_per_second: false
+
+dataset: synthetic_sem_alpaca
+dataset_dir: /workspace/binary/data
+template: qwen3_vl_nothink
+
+cutoff_len: 512  # Reduced from 1024 to save memory
+max_samples: 5  # Minimal samples for quick test
+overwrite_cache: true
+preprocessing_num_workers: 1  # Reduced to save memory
+
+output_dir: checkpoints/qwen3_vl_2gpu_minimal
+logging_steps: 1
+save_steps: 5
+save_strategy: steps
+overwrite_output_dir: true
+
+val_size: 0.0
+eval_steps: 5
+per_device_eval_batch_size: 1
+
+# Multi-GPU settings - minimal batch per GPU
+per_device_train_batch_size: 1  # per GPU
+gradient_accumulation_steps: 8  # Effective batch = 1 * 2 * 8 = 16
+learning_rate: 2.0e-5
+num_train_epochs: 0.2
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+warmup_steps: 0
+weight_decay: 0.01
+max_grad_norm: 1.0
+
+bf16: true
+ddp_timeout: 180000000
+ddp_find_unused_parameters: false
+
+deepspeed: null
+fsdp: null
+
+report_to: []
+logging_dir: null
+push_to_hub: false

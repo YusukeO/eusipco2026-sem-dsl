@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the EUSIPCO 2026 paper."
+title: "Bridging the Sim-to-Real Gap in Semiconductor Visual Program Synthesis via Input Binarization"
+authors:
+  - family-names: Ohtsubo
+    given-names: Yusuke
+    email: yusuke.ohtsubo.nb@hitachi.com
+    affiliation: "Hitachi, Ltd. R&D Group"
+  - family-names: Dohi
+    given-names: Kota
+    affiliation: "Hitachi, Ltd. R&D Group"
+  - family-names: Yawata
+    given-names: Koichiro
+    affiliation: "Hitachi, Ltd. R&D Group"
+  - family-names: Takeshita
+    given-names: Koki
+    affiliation: "Hitachi, Ltd. R&D Group"
+  - family-names: Sasaki
+    given-names: Tatsuya
+    affiliation: "Hitachi, Ltd. R&D Group"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Bridging the Sim-to-Real Gap in Semiconductor Visual Program Synthesis via Input Binarization"
+  authors:
+    - family-names: Ohtsubo
+      given-names: Yusuke
+    - family-names: Dohi
+      given-names: Kota
+    - family-names: Yawata
+      given-names: Koichiro
+    - family-names: Takeshita
+      given-names: Koki
+    - family-names: Sasaki
+      given-names: Tatsuya
+  collection-title: "Proceedings of the 34th European Signal Processing Conference (EUSIPCO)"
+  year: 2026
+  publisher:
+    name: EURASIP
+  notes: "Accepted; final citation/DOI to be updated upon publication."

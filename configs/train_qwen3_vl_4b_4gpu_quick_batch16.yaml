@@ -1,0 +1,57 @@
+# Quick test for Qwen3-VL-4B on 4x A100 GPUs - batch=16
+# Maximum batch size test
+
+model_name_or_path: Qwen/Qwen3-VL-4B-Instruct
+
+stage: sft
+do_train: true
+finetuning_type: full
+
+freeze_vision_tower: false
+freeze_multi_modal_projector: false
+
+pure_bf16: true
+use_llama_pro: false
+use_adam_mini: false
+compute_accuracy: false
+disable_shuffling: false
+plot_loss: true
+include_effective_tokens_per_second: false
+
+dataset: synthetic_sem_alpaca
+dataset_dir: /workspace/binary/data
+template: qwen3_vl_nothink
+
+cutoff_len: 1024
+max_samples: 80  # 80 samples (20 per GPU)
+overwrite_cache: true
+preprocessing_num_workers: 4
+
+output_dir: /workspace/binary/checkpoints/qwen3_vl_4b_quick_batch16
+logging_steps: 1
+save_steps: 999999  # Don't save checkpoints
+save_strategy: steps
+overwrite_output_dir: true
+
+val_size: 0.0
+eval_steps: 5
+per_device_eval_batch_size: 1
+
+per_device_train_batch_size: 16
+gradient_accumulation_steps: 1
+learning_rate: 2.0e-5
+num_train_epochs: 0.25  # Very short training
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+warmup_steps: 0
+weight_decay: 0.01
+max_grad_norm: 1.0
+
+bf16: true
+ddp_timeout: 180000000
+deepspeed: null
+fsdp: null
+
+report_to: []
+logging_dir: null
+push_to_hub: false

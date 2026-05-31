@@ -1,0 +1,59 @@
+# Qwen3-VL-8B-Instruct DSL2 v3 (NetDSL-L2) training config for 1x H200 GPU
+# Dataset: 18,900 train samples from dsl2_sem_v3
+# DSL2 v3: Extended diversity with randomized structure parameters
+
+model_name_or_path: Qwen/Qwen3-VL-8B-Instruct
+
+stage: sft
+do_train: true
+finetuning_type: full
+
+freeze_vision_tower: false
+freeze_multi_modal_projector: false
+
+pure_bf16: true
+gradient_checkpointing: true
+use_llama_pro: false
+use_adam_mini: false
+compute_accuracy: false
+disable_shuffling: false
+plot_loss: true
+include_effective_tokens_per_second: false
+
+dataset: dsl2_v3_alpaca
+dataset_dir: /workspace/binary/data
+template: qwen3_vl_nothink
+
+cutoff_len: 2048
+overwrite_cache: true
+preprocessing_num_workers: 16
+dataloader_num_workers: 4
+
+output_dir: /workspace/binary/checkpoints/qwen3_vl_8b_dsl2_v3_l2
+logging_steps: 10
+save_strategy: epoch
+save_only_model: false
+overwrite_output_dir: true
+
+val_size: 0.0
+eval_steps: 500
+per_device_eval_batch_size: 1
+
+per_device_train_batch_size: 8
+gradient_accumulation_steps: 12
+learning_rate: 2.0e-5
+num_train_epochs: 1.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+warmup_steps: 0
+weight_decay: 0.01
+max_grad_norm: 1.0
+
+bf16: true
+ddp_timeout: 180000000
+deepspeed: null
+fsdp: null
+
+report_to: []
+logging_dir: null
+push_to_hub: false
