@@ -181,11 +181,32 @@ Generates:
 
 ## Pretrained checkpoints
 
-Fine-tuned Qwen3-VL-8B weights are too large for Git. We plan to release them on HuggingFace Hub:
+The fine-tuned Qwen3-VL-8B weights (3 epochs on the v3 synthetic dataset) are released on HuggingFace Hub:
 
-🤗 `YusukeO/qwen3-vl-8b-netdsl-l2` — *link to be added once the upload completes*
+🤗 **[utsubo12/qwen3-vl-8b-netdsl-l2](https://huggingface.co/utsubo12/qwen3-vl-8b-netdsl-l2)** (≈ 16 GB, BF16, MIT)
 
-Once available, you can skip Step 3.3 and pass the HuggingFace repo ID directly to `--model-dir`.
+Skip Step 3.3 and pass the HuggingFace repo ID directly to `--model-dir`:
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python src/eval_dsl2_v3_miic_fulldata.py \
+    --model-dir utsubo12/qwen3-vl-8b-netdsl-l2 \
+    --input-dir data/miic_iad/preprocessed_thr96_normal \
+    --gt-dir    data/miic_iad/preprocessed_thr96_normal \
+    --output-dir results/dsl2_v3_3epoch_miic_binary_fulldata \
+    --input-type binary
+```
+
+Or use it directly with `transformers`:
+
+```python
+from transformers import AutoProcessor, AutoModelForImageTextToText
+import torch
+model = AutoModelForImageTextToText.from_pretrained(
+    "utsubo12/qwen3-vl-8b-netdsl-l2",
+    torch_dtype=torch.bfloat16, device_map="cuda",
+)
+processor = AutoProcessor.from_pretrained("utsubo12/qwen3-vl-8b-netdsl-l2")
+```
 
 ---
 
