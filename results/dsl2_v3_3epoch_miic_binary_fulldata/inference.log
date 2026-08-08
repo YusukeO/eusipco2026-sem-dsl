@@ -1,0 +1,89 @@
+2025-12-30 11:11:34,293 - INFO - Found 1034 image pairs
+2025-12-30 11:11:34,294 - INFO - ============================================================
+2025-12-30 11:11:34,294 - INFO - DSL2 v3 MIIC Full Data Evaluation
+2025-12-30 11:11:34,295 - INFO - ============================================================
+2025-12-30 11:11:34,295 - INFO - Model: checkpoints/qwen3_vl_8b_dsl2_v3_l2_3epoch
+2025-12-30 11:11:34,296 - INFO - Input Type: BINARY
+2025-12-30 11:11:34,296 - INFO - GT Type: Binary (thr96)
+2025-12-30 11:11:34,297 - INFO - Samples: 1034
+2025-12-30 11:11:34,297 - INFO - Loading model...
+2025-12-30 11:11:37,351 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-12-30 11:12:06,660 - INFO - Model loaded successfully
+2025-12-30 11:12:06,662 - INFO - Samples to process: 1034
+2025-12-30 11:13:17,488 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00003.png: list index out of range
+2025-12-30 11:21:59,599 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00039.png: list index out of range
+2025-12-30 11:58:15,820 - INFO - Found 1034 image pairs
+2025-12-30 11:58:15,821 - INFO - ============================================================
+2025-12-30 11:58:15,822 - INFO - DSL2 v3 MIIC Full Data Evaluation
+2025-12-30 11:58:15,822 - INFO - ============================================================
+2025-12-30 11:58:15,823 - INFO - Model: checkpoints/qwen3_vl_8b_dsl2_v3_l2_3epoch
+2025-12-30 11:58:15,823 - INFO - Input Type: BINARY
+2025-12-30 11:58:15,824 - INFO - GT Type: Binary (thr96)
+2025-12-30 11:58:15,824 - INFO - Samples: 1034
+2025-12-30 11:58:15,825 - INFO - Loading model...
+2025-12-30 11:58:18,502 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-12-30 11:58:49,789 - INFO - Model loaded successfully
+2025-12-30 11:58:49,792 - INFO - Resuming from checkpoint: 48 samples already processed
+2025-12-30 11:58:49,793 - INFO - Samples to process: 986
+2025-12-30 11:59:19,625 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00003.png: list index out of range
+2025-12-30 11:59:47,947 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00039.png: list index out of range
+2025-12-30 12:01:59,188 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00058.png: invalid literal for int() with base 10: '-'
+2025-12-30 12:12:09,483 - INFO - Checkpoint saved: 98 samples processed
+2025-12-30 12:20:07,255 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00128.png: list index out of range
+2025-12-30 12:25:25,936 - INFO - Checkpoint saved: 148 samples processed
+2025-12-30 12:25:54,733 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00149.png: list index out of range
+2025-12-30 12:39:37,252 - INFO - Checkpoint saved: 198 samples processed
+2025-12-30 12:52:57,037 - INFO - Checkpoint saved: 248 samples processed
+2025-12-30 13:07:02,503 - INFO - Checkpoint saved: 298 samples processed
+2025-12-30 13:18:50,863 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00346.png: Unknown L2 command: W
+2025-12-30 13:19:12,974 - INFO - Checkpoint saved: 348 samples processed
+2025-12-30 13:28:34,947 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00383.png: list index out of range
+2025-12-30 13:31:30,042 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00394.png: list index out of range
+2025-12-30 13:32:14,689 - INFO - Checkpoint saved: 398 samples processed
+2025-12-30 13:37:39,505 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00418.png: list index out of range
+2025-12-30 13:46:06,967 - INFO - Checkpoint saved: 448 samples processed
+2025-12-30 13:51:17,809 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00467.png: list index out of range
+2025-12-30 13:59:39,179 - INFO - Checkpoint saved: 498 samples processed
+2025-12-30 14:01:59,489 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00507.png: invalid literal for int() with base 10: '-'
+2025-12-30 14:11:26,686 - INFO - Checkpoint saved: 548 samples processed
+2025-12-30 14:23:53,604 - INFO - Checkpoint saved: 598 samples processed
+2025-12-30 14:32:21,231 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00631.png: list index out of range
+2025-12-30 14:34:42,599 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00639.png: list index out of range
+2025-12-30 14:36:45,569 - INFO - Checkpoint saved: 648 samples processed
+2025-12-30 14:44:44,243 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00680.png: list index out of range
+2025-12-30 14:49:50,759 - INFO - Checkpoint saved: 698 samples processed
+2025-12-30 14:58:02,810 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00730.png: list index out of range
+2025-12-30 15:00:38,672 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00740.png: list index out of range
+2025-12-30 15:02:33,063 - INFO - Checkpoint saved: 748 samples processed
+2025-12-30 15:09:47,555 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00771.png: list index out of range
+2025-12-30 15:10:14,678 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00772.png: list index out of range
+2025-12-30 15:16:55,855 - INFO - Checkpoint saved: 798 samples processed
+2025-12-30 15:18:38,909 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00802.png: list index out of range
+2025-12-30 15:29:42,336 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00845.png: list index out of range
+2025-12-30 15:30:16,619 - INFO - Checkpoint saved: 848 samples processed
+2025-12-30 15:33:53,813 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00862.png: list index out of range
+2025-12-30 15:38:01,371 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00875.png: invalid literal for int() with base 10: '-'
+2025-12-30 15:38:28,561 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00876.png: Unknown L2 command: W
+2025-12-30 15:42:25,041 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00889.png: list index out of range
+2025-12-30 15:44:41,230 - INFO - Checkpoint saved: 898 samples processed
+2025-12-30 15:48:11,686 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00911.png: list index out of range
+2025-12-30 15:49:06,199 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00914.png: list index out of range
+2025-12-30 15:49:33,813 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00915.png: list index out of range
+2025-12-30 15:57:19,009 - INFO - Checkpoint saved: 948 samples processed
+2025-12-30 16:08:23,990 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00989.png: list index out of range
+2025-12-30 16:10:43,025 - WARNING - Error processing data/miic_iad/preprocessed_thr96_normal/test_normal_00997.png: Unknown L2 command: W
+2025-12-30 16:11:00,045 - INFO - Checkpoint saved: 998 samples processed
+2025-12-30 16:19:57,315 - INFO - 
+2025-12-30 16:19:57,316 - INFO - ============================================================
+2025-12-30 16:19:57,316 - INFO - Results:
+2025-12-30 16:19:57,317 - INFO -   Total samples: 986
+2025-12-30 16:19:57,317 - INFO -   Execution rate: 97.06% (957/986)
+2025-12-30 16:19:57,318 - INFO -   Mean IoU: 0.3619 +/- 0.0882
+2025-12-30 16:19:57,318 - INFO -   Mean Dice: 0.5256 +/- 0.0912
+2025-12-30 16:19:57,319 - INFO -   Mean BF1@2px: 0.4412
+2025-12-30 16:19:57,319 - INFO -   Mean Skeleton F1: 0.1746
+2025-12-30 16:19:57,320 - INFO -   Mean ASSD: 4.1327
+2025-12-30 16:19:57,321 - INFO -   Mean HD95: 13.7057
+2025-12-30 16:19:57,321 - INFO - 
+2025-12-30 16:19:57,322 - INFO - Results saved to: results/dsl2_v3_3epoch_miic_binary_fulldata
+2025-12-30 16:19:57,322 - INFO - ============================================================

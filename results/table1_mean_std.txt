@@ -1,0 +1,23 @@
+# paper_v10.tex Table 1 — mean ± std (ddof=0)
+
+Binary: 957/986 successful samples    Raw: 1019/1034 successful samples
+
+(mean and std computed over successful samples only, matching summary.json)
+
+
+| Metric | Raw (mean ± std) | Binary (mean ± std) |
+|---|---|---|
+| Mean IoU | 0.2865 ± 0.0802 | 0.3619 ± 0.0882 |
+| Mean Dice | 0.4393 ± 0.0980 | 0.5256 ± 0.0912 |
+| Mean BF1@2px | 0.4054 ± 0.1106 | 0.4412 ± 0.1098 |
+| Mean SkF1@1px | 0.1276 ± 0.0960 | 0.1746 ± 0.1145 |
+| Mean ASSD | 4.7768 ± 3.4596 | 4.1327 ± 1.2757 |
+| Mean HD95 | 16.9972 ± 17.5053 | 13.7057 ± 7.9000 |
+
+## LaTeX rows (paste into paper_v10.tex Table 1)
+Mean IoU & 0.2865 $\pm$ 0.0802 & \textbf{0.3619 $\pm$ 0.0882} \\
+Mean Dice & 0.4393 $\pm$ 0.0980 & \textbf{0.5256 $\pm$ 0.0912} \\
+Mean BF1@2px & 0.4054 $\pm$ 0.1106 & \textbf{0.4412 $\pm$ 0.1098} \\
+Mean SkF1@1px & 0.1276 $\pm$ 0.0960 & \textbf{0.1746 $\pm$ 0.1145} \\
+Mean ASSD & 4.7768 $\pm$ 3.4596 & \textbf{4.1327 $\pm$ 1.2757} \\
+Mean HD95 & 16.9972 $\pm$ 17.5053 & \textbf{13.7057 $\pm$ 7.9000} \\

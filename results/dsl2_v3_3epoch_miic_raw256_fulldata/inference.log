@@ -1,0 +1,62 @@
+2025-12-30 16:33:17,818 - INFO - Found 1034 image pairs
+2025-12-30 16:33:17,819 - INFO - ============================================================
+2025-12-30 16:33:17,820 - INFO - DSL2 v3 MIIC Full Data Evaluation
+2025-12-30 16:33:17,820 - INFO - ============================================================
+2025-12-30 16:33:17,821 - INFO - Model: checkpoints/qwen3_vl_8b_dsl2_v3_l2_3epoch
+2025-12-30 16:33:17,821 - INFO - Input Type: RAW
+2025-12-30 16:33:17,822 - INFO - Input Resize: 256x256
+2025-12-30 16:33:17,822 - INFO - GT Type: Binary (thr96)
+2025-12-30 16:33:17,822 - INFO - Samples: 1034
+2025-12-30 16:33:17,823 - INFO - Loading model...
+2025-12-30 16:33:20,494 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2025-12-30 16:33:51,224 - INFO - Model loaded successfully
+2025-12-30 16:33:51,226 - INFO - Samples to process: 1034
+2025-12-30 16:38:02,211 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00019.png: list index out of range
+2025-12-30 16:38:42,280 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00021.png: list index out of range
+2025-12-30 16:39:23,819 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00023.png: list index out of range
+2025-12-30 16:45:17,565 - INFO - Checkpoint saved: 50 samples processed
+2025-12-30 16:56:02,181 - INFO - Checkpoint saved: 100 samples processed
+2025-12-30 17:03:23,623 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00131.png: list index out of range
+2025-12-30 17:05:51,738 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00142.png: list index out of range
+2025-12-30 17:07:54,369 - INFO - Checkpoint saved: 150 samples processed
+2025-12-30 17:14:04,085 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00179.png: list index out of range
+2025-12-30 17:19:43,469 - INFO - Checkpoint saved: 200 samples processed
+2025-12-30 17:30:28,773 - INFO - Checkpoint saved: 250 samples processed
+2025-12-30 17:32:53,250 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00260.png: list index out of range
+2025-12-30 17:40:50,350 - INFO - Checkpoint saved: 300 samples processed
+2025-12-30 17:49:46,497 - INFO - Checkpoint saved: 350 samples processed
+2025-12-30 17:51:47,607 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00358.png: list index out of range
+2025-12-30 17:59:23,463 - INFO - Checkpoint saved: 400 samples processed
+2025-12-30 18:05:06,763 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00427.png: list index out of range
+2025-12-30 18:07:37,936 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00437.png: list index out of range
+2025-12-30 18:09:52,068 - INFO - Checkpoint saved: 450 samples processed
+2025-12-30 18:17:01,880 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00485.png: list index out of range
+2025-12-30 18:19:50,274 - INFO - Checkpoint saved: 500 samples processed
+2025-12-30 18:29:10,106 - INFO - Checkpoint saved: 550 samples processed
+2025-12-30 18:37:49,515 - INFO - Checkpoint saved: 600 samples processed
+2025-12-30 18:41:16,430 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00617.png: list index out of range
+2025-12-30 18:48:12,548 - INFO - Checkpoint saved: 650 samples processed
+2025-12-30 18:57:32,038 - INFO - Checkpoint saved: 700 samples processed
+2025-12-30 19:06:33,560 - INFO - Checkpoint saved: 750 samples processed
+2025-12-30 19:16:52,698 - INFO - Checkpoint saved: 800 samples processed
+2025-12-30 19:22:00,660 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00826.png: invalid literal for int() with base 10: 'H'
+2025-12-30 19:25:28,411 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00844.png: list index out of range
+2025-12-30 19:26:36,874 - INFO - Checkpoint saved: 850 samples processed
+2025-12-30 19:31:49,750 - WARNING - Error processing results/dsl2_v3_3epoch_miic_raw256_fulldata/temp_resized/test_normal_00876.png: Unknown L2 command: V
+2025-12-30 19:35:59,505 - INFO - Checkpoint saved: 900 samples processed
+2025-12-30 19:45:32,932 - INFO - Checkpoint saved: 950 samples processed
+2025-12-30 19:54:40,940 - INFO - Checkpoint saved: 1000 samples processed
+2025-12-30 20:00:48,724 - INFO - 
+2025-12-30 20:00:48,725 - INFO - ============================================================
+2025-12-30 20:00:48,725 - INFO - Results:
+2025-12-30 20:00:48,726 - INFO -   Total samples: 1034
+2025-12-30 20:00:48,726 - INFO -   Execution rate: 98.55% (1019/1034)
+2025-12-30 20:00:48,726 - INFO -   Mean IoU: 0.2865 +/- 0.0802
+2025-12-30 20:00:48,727 - INFO -   Mean Dice: 0.4393 +/- 0.0980
+2025-12-30 20:00:48,727 - INFO -   Mean BF1@2px: 0.4054
+2025-12-30 20:00:48,727 - INFO -   Mean Skeleton F1: 0.1276
+2025-12-30 20:00:48,728 - INFO -   Mean ASSD: 4.7768
+2025-12-30 20:00:48,728 - INFO -   Mean HD95: 16.9972
+2025-12-30 20:00:48,728 - INFO - 
+2025-12-30 20:00:48,729 - INFO - Results saved to: results/dsl2_v3_3epoch_miic_raw256_fulldata
+2025-12-30 20:00:48,729 - INFO - ============================================================

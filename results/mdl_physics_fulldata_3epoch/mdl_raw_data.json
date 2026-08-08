@@ -1,0 +1,8154 @@
+[
+  {
+    "gzip_len": 93,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 626,
+    "name": "test_normal_00001",
+    "iou": 0.4256742120654175
+  },
+  {
+    "gzip_len": 241,
+    "theory_bits": 1510,
+    "dof": 223,
+    "residual_entropy": 2096,
+    "name": "test_normal_00002",
+    "iou": 0.2997282691661832
+  },
+  {
+    "gzip_len": 180,
+    "theory_bits": 1084,
+    "dof": 149,
+    "residual_entropy": 1779,
+    "name": "test_normal_00003",
+    "iou": 0.45377807336164117
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 532,
+    "name": "test_normal_00004",
+    "iou": 0.3344540183604445
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 715,
+    "name": "test_normal_00005",
+    "iou": 0.3832774565173368
+  },
+  {
+    "gzip_len": 150,
+    "theory_bits": 766,
+    "dof": 105,
+    "residual_entropy": 964,
+    "name": "test_normal_00006",
+    "iou": 0.2878779579316389
+  },
+  {
+    "gzip_len": 124,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 611,
+    "name": "test_normal_00007",
+    "iou": 0.3054763455104744
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 958,
+    "dof": 131,
+    "residual_entropy": 816,
+    "name": "test_normal_00008",
+    "iou": 0.20728406399535984
+  },
+  {
+    "gzip_len": 184,
+    "theory_bits": 1088,
+    "dof": 151,
+    "residual_entropy": 1607,
+    "name": "test_normal_00009",
+    "iou": 0.308048860290108
+  },
+  {
+    "gzip_len": 177,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1105,
+    "name": "test_normal_00010",
+    "iou": 0.22624684343434343
+  },
+  {
+    "gzip_len": 158,
+    "theory_bits": 1144,
+    "dof": 157,
+    "residual_entropy": 885,
+    "name": "test_normal_00011",
+    "iou": 0.4092188331938845
+  },
+  {
+    "gzip_len": 181,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 985,
+    "name": "test_normal_00012",
+    "iou": 0.3329979879275654
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 939,
+    "name": "test_normal_00013",
+    "iou": 0.28239533536143707
+  },
+  {
+    "gzip_len": 154,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 1146,
+    "name": "test_normal_00014",
+    "iou": 0.23844614264919942
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 3027,
+    "name": "test_normal_00015",
+    "iou": 0.2752291068253317
+  },
+  {
+    "gzip_len": 124,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1569,
+    "name": "test_normal_00016",
+    "iou": 0.31962426312599856
+  },
+  {
+    "gzip_len": 128,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 899,
+    "name": "test_normal_00017",
+    "iou": 0.17379036471940643
+  },
+  {
+    "gzip_len": 156,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 1159,
+    "name": "test_normal_00018",
+    "iou": 0.1834332955098071
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 793,
+    "name": "test_normal_00020",
+    "iou": 0.3058729080466868
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 622,
+    "name": "test_normal_00022",
+    "iou": 0.3665798563011396
+  },
+  {
+    "gzip_len": 97,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 615,
+    "name": "test_normal_00024",
+    "iou": 0.19412631278810055
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 676,
+    "name": "test_normal_00025",
+    "iou": 0.35621873382784197
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 660,
+    "name": "test_normal_00026",
+    "iou": 0.2742004351096924
+  },
+  {
+    "gzip_len": 96,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 505,
+    "name": "test_normal_00027",
+    "iou": 0.32268725604718085
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 906,
+    "name": "test_normal_00028",
+    "iou": 0.2581371334159438
+  },
+  {
+    "gzip_len": 90,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 1971,
+    "name": "test_normal_00029",
+    "iou": 0.3685072531586336
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 747,
+    "name": "test_normal_00030",
+    "iou": 0.3033445909140429
+  },
+  {
+    "gzip_len": 99,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 735,
+    "name": "test_normal_00031",
+    "iou": 0.16715718062553
+  },
+  {
+    "gzip_len": 170,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 881,
+    "name": "test_normal_00032",
+    "iou": 0.16460257987014845
+  },
+  {
+    "gzip_len": 140,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 607,
+    "name": "test_normal_00033",
+    "iou": 0.3683461334745763
+  },
+  {
+    "gzip_len": 236,
+    "theory_bits": 1544,
+    "dof": 223,
+    "residual_entropy": 1520,
+    "name": "test_normal_00034",
+    "iou": 0.26824085005903187
+  },
+  {
+    "gzip_len": 170,
+    "theory_bits": 1040,
+    "dof": 143,
+    "residual_entropy": 1107,
+    "name": "test_normal_00035",
+    "iou": 0.2170611646418098
+  },
+  {
+    "gzip_len": 213,
+    "theory_bits": 1440,
+    "dof": 197,
+    "residual_entropy": 1291,
+    "name": "test_normal_00036",
+    "iou": 0.23437774267158154
+  },
+  {
+    "gzip_len": 166,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 733,
+    "name": "test_normal_00037",
+    "iou": 0.3131096672438326
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 671,
+    "name": "test_normal_00038",
+    "iou": 0.2324407469994367
+  },
+  {
+    "gzip_len": 169,
+    "theory_bits": 1206,
+    "dof": 165,
+    "residual_entropy": 1600,
+    "name": "test_normal_00039",
+    "iou": 0.3872188913216968
+  },
+  {
+    "gzip_len": 263,
+    "theory_bits": 1726,
+    "dof": 243,
+    "residual_entropy": 1607,
+    "name": "test_normal_00040",
+    "iou": 0.23700695257107454
+  },
+  {
+    "gzip_len": 263,
+    "theory_bits": 1608,
+    "dof": 239,
+    "residual_entropy": 2054,
+    "name": "test_normal_00041",
+    "iou": 0.2284774480571726
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 764,
+    "name": "test_normal_00042",
+    "iou": 0.24842907239617637
+  },
+  {
+    "gzip_len": 140,
+    "theory_bits": 1572,
+    "dof": 213,
+    "residual_entropy": 607,
+    "name": "test_normal_00043",
+    "iou": 0.36435718642335524
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 661,
+    "name": "test_normal_00044",
+    "iou": 0.42758045934750105
+  },
+  {
+    "gzip_len": 193,
+    "theory_bits": 1232,
+    "dof": 179,
+    "residual_entropy": 1457,
+    "name": "test_normal_00045",
+    "iou": 0.2543315743183817
+  },
+  {
+    "gzip_len": 93,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1893,
+    "name": "test_normal_00046",
+    "iou": 0.11914955373340105
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 2083,
+    "name": "test_normal_00047",
+    "iou": 0.26987885964113306
+  },
+  {
+    "gzip_len": 126,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 741,
+    "name": "test_normal_00048",
+    "iou": 0.3189972581276929
+  },
+  {
+    "gzip_len": 226,
+    "theory_bits": 1374,
+    "dof": 189,
+    "residual_entropy": 1745,
+    "name": "test_normal_00049",
+    "iou": 0.19353577179664136
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 774,
+    "dof": 107,
+    "residual_entropy": 759,
+    "name": "test_normal_00050",
+    "iou": 0.4633803205428816
+  },
+  {
+    "gzip_len": 228,
+    "theory_bits": 1356,
+    "dof": 193,
+    "residual_entropy": 1462,
+    "name": "test_normal_00051",
+    "iou": 0.35907897649998416
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 739,
+    "name": "test_normal_00052",
+    "iou": 0.30674030375298106
+  },
+  {
+    "gzip_len": 164,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1687,
+    "name": "test_normal_00053",
+    "iou": 0.22949759682738108
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 763,
+    "name": "test_normal_00054",
+    "iou": 0.3408559076666799
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 606,
+    "name": "test_normal_00055",
+    "iou": 0.3625999631163344
+  },
+  {
+    "gzip_len": 91,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 629,
+    "name": "test_normal_00056",
+    "iou": 0.3989812219308557
+  },
+  {
+    "gzip_len": 216,
+    "theory_bits": 1288,
+    "dof": 179,
+    "residual_entropy": 1776,
+    "name": "test_normal_00057",
+    "iou": 0.18052330082056045
+  },
+  {
+    "gzip_len": 185,
+    "theory_bits": 1206,
+    "dof": 165,
+    "residual_entropy": 1764,
+    "name": "test_normal_00058",
+    "iou": 0.4376064322821237
+  },
+  {
+    "gzip_len": 131,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 555,
+    "name": "test_normal_00059",
+    "iou": 0.3299604407101056
+  },
+  {
+    "gzip_len": 287,
+    "theory_bits": 1930,
+    "dof": 277,
+    "residual_entropy": 1847,
+    "name": "test_normal_00060",
+    "iou": 0.2666487844131776
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 514,
+    "name": "test_normal_00061",
+    "iou": 0.279827137008395
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 630,
+    "name": "test_normal_00062",
+    "iou": 0.3213955495284473
+  },
+  {
+    "gzip_len": 126,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 902,
+    "name": "test_normal_00063",
+    "iou": 0.22039781591263652
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1210,
+    "dof": 165,
+    "residual_entropy": 1479,
+    "name": "test_normal_00064",
+    "iou": 0.29971400942328663
+  },
+  {
+    "gzip_len": 175,
+    "theory_bits": 954,
+    "dof": 135,
+    "residual_entropy": 1052,
+    "name": "test_normal_00065",
+    "iou": 0.1652040104830372
+  },
+  {
+    "gzip_len": 259,
+    "theory_bits": 1626,
+    "dof": 233,
+    "residual_entropy": 1692,
+    "name": "test_normal_00066",
+    "iou": 0.16880132149098656
+  },
+  {
+    "gzip_len": 108,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 763,
+    "name": "test_normal_00067",
+    "iou": 0.3203886285894967
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 1669,
+    "name": "test_normal_00068",
+    "iou": 0.36154910780485394
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 770,
+    "name": "test_normal_00069",
+    "iou": 0.2919848673543718
+  },
+  {
+    "gzip_len": 124,
+    "theory_bits": 774,
+    "dof": 107,
+    "residual_entropy": 1590,
+    "name": "test_normal_00070",
+    "iou": 0.23366579425149137
+  },
+  {
+    "gzip_len": 158,
+    "theory_bits": 888,
+    "dof": 127,
+    "residual_entropy": 3811,
+    "name": "test_normal_00071",
+    "iou": 0.12704860624737357
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 559,
+    "name": "test_normal_00072",
+    "iou": 0.38686387358953733
+  },
+  {
+    "gzip_len": 108,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 3695,
+    "name": "test_normal_00073",
+    "iou": 0.2222111973804976
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 735,
+    "name": "test_normal_00074",
+    "iou": 0.254808263794784
+  },
+  {
+    "gzip_len": 109,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 649,
+    "name": "test_normal_00075",
+    "iou": 0.410958904109589
+  },
+  {
+    "gzip_len": 159,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 857,
+    "name": "test_normal_00076",
+    "iou": 0.3004246730858176
+  },
+  {
+    "gzip_len": 124,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 662,
+    "name": "test_normal_00077",
+    "iou": 0.42447664212539626
+  },
+  {
+    "gzip_len": 162,
+    "theory_bits": 952,
+    "dof": 133,
+    "residual_entropy": 1808,
+    "name": "test_normal_00078",
+    "iou": 0.2171754018498035
+  },
+  {
+    "gzip_len": 131,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 972,
+    "name": "test_normal_00079",
+    "iou": 0.29077080590902443
+  },
+  {
+    "gzip_len": 281,
+    "theory_bits": 1782,
+    "dof": 257,
+    "residual_entropy": 2009,
+    "name": "test_normal_00080",
+    "iou": 0.25477971737323357
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 2803,
+    "name": "test_normal_00081",
+    "iou": 0.4671449820631726
+  },
+  {
+    "gzip_len": 174,
+    "theory_bits": 1004,
+    "dof": 139,
+    "residual_entropy": 1272,
+    "name": "test_normal_00082",
+    "iou": 0.23556557201116118
+  },
+  {
+    "gzip_len": 166,
+    "theory_bits": 1162,
+    "dof": 155,
+    "residual_entropy": 1012,
+    "name": "test_normal_00083",
+    "iou": 0.08736059479553904
+  },
+  {
+    "gzip_len": 95,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 4657,
+    "name": "test_normal_00084",
+    "iou": 0.39854348136512924
+  },
+  {
+    "gzip_len": 152,
+    "theory_bits": 922,
+    "dof": 127,
+    "residual_entropy": 1129,
+    "name": "test_normal_00085",
+    "iou": 0.30429704608496766
+  },
+  {
+    "gzip_len": 126,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 724,
+    "name": "test_normal_00086",
+    "iou": 0.29791598909209177
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 712,
+    "name": "test_normal_00087",
+    "iou": 0.27667762571042637
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 535,
+    "name": "test_normal_00088",
+    "iou": 0.3740716128527871
+  },
+  {
+    "gzip_len": 280,
+    "theory_bits": 1846,
+    "dof": 273,
+    "residual_entropy": 1865,
+    "name": "test_normal_00089",
+    "iou": 0.3397446390571288
+  },
+  {
+    "gzip_len": 256,
+    "theory_bits": 1560,
+    "dof": 227,
+    "residual_entropy": 1721,
+    "name": "test_normal_00090",
+    "iou": 0.2408038019683419
+  },
+  {
+    "gzip_len": 309,
+    "theory_bits": 1960,
+    "dof": 285,
+    "residual_entropy": 2244,
+    "name": "test_normal_00091",
+    "iou": 0.2214968367209584
+  },
+  {
+    "gzip_len": 238,
+    "theory_bits": 1488,
+    "dof": 209,
+    "residual_entropy": 1712,
+    "name": "test_normal_00092",
+    "iou": 0.2581949224976322
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1035,
+    "name": "test_normal_00093",
+    "iou": 0.2790806157499682
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 630,
+    "name": "test_normal_00094",
+    "iou": 0.3348729792147806
+  },
+  {
+    "gzip_len": 82,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 1311,
+    "name": "test_normal_00095",
+    "iou": 0.2246802510993991
+  },
+  {
+    "gzip_len": 78,
+    "theory_bits": 462,
+    "dof": 63,
+    "residual_entropy": 1861,
+    "name": "test_normal_00096",
+    "iou": 0.15718766644966561
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 875,
+    "name": "test_normal_00097",
+    "iou": 0.33148682519957035
+  },
+  {
+    "gzip_len": 111,
+    "theory_bits": 626,
+    "dof": 87,
+    "residual_entropy": 754,
+    "name": "test_normal_00098",
+    "iou": 0.12020154575344806
+  },
+  {
+    "gzip_len": 259,
+    "theory_bits": 1512,
+    "dof": 223,
+    "residual_entropy": 1718,
+    "name": "test_normal_00099",
+    "iou": 0.20089319506471878
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 912,
+    "name": "test_normal_00100",
+    "iou": 0.34753413720392246
+  },
+  {
+    "gzip_len": 110,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 552,
+    "name": "test_normal_00101",
+    "iou": 0.2982133717954683
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 544,
+    "dof": 75,
+    "residual_entropy": 3382,
+    "name": "test_normal_00102",
+    "iou": 0.2165802472923634
+  },
+  {
+    "gzip_len": 341,
+    "theory_bits": 2312,
+    "dof": 339,
+    "residual_entropy": 2289,
+    "name": "test_normal_00103",
+    "iou": 0.28230633060777205
+  },
+  {
+    "gzip_len": 104,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 416,
+    "name": "test_normal_00104",
+    "iou": 0.33327131061751364
+  },
+  {
+    "gzip_len": 106,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 672,
+    "name": "test_normal_00105",
+    "iou": 0.2209573776804409
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 655,
+    "name": "test_normal_00106",
+    "iou": 0.27853277504346335
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 711,
+    "name": "test_normal_00107",
+    "iou": 0.3682181217295511
+  },
+  {
+    "gzip_len": 117,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 651,
+    "name": "test_normal_00108",
+    "iou": 0.28249888400723633
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 691,
+    "name": "test_normal_00109",
+    "iou": 0.266828174881699
+  },
+  {
+    "gzip_len": 171,
+    "theory_bits": 1062,
+    "dof": 145,
+    "residual_entropy": 1134,
+    "name": "test_normal_00110",
+    "iou": 0.25709569984379144
+  },
+  {
+    "gzip_len": 165,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 1150,
+    "name": "test_normal_00111",
+    "iou": 0.24819166793834885
+  },
+  {
+    "gzip_len": 167,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1096,
+    "name": "test_normal_00112",
+    "iou": 0.25048927797302134
+  },
+  {
+    "gzip_len": 179,
+    "theory_bits": 1138,
+    "dof": 159,
+    "residual_entropy": 2419,
+    "name": "test_normal_00113",
+    "iou": 0.29187067451709536
+  },
+  {
+    "gzip_len": 261,
+    "theory_bits": 1584,
+    "dof": 233,
+    "residual_entropy": 2007,
+    "name": "test_normal_00114",
+    "iou": 0.28649786835811586
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 1845,
+    "name": "test_normal_00115",
+    "iou": 0.2029426483835452
+  },
+  {
+    "gzip_len": 95,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 592,
+    "name": "test_normal_00116",
+    "iou": 0.31293655413271243
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 3647,
+    "name": "test_normal_00117",
+    "iou": 0.29424111558783084
+  },
+  {
+    "gzip_len": 271,
+    "theory_bits": 1874,
+    "dof": 263,
+    "residual_entropy": 1915,
+    "name": "test_normal_00118",
+    "iou": 0.3245333514776258
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 1392,
+    "dof": 191,
+    "residual_entropy": 817,
+    "name": "test_normal_00119",
+    "iou": 0.27152542372881355
+  },
+  {
+    "gzip_len": 294,
+    "theory_bits": 2044,
+    "dof": 297,
+    "residual_entropy": 2058,
+    "name": "test_normal_00120",
+    "iou": 0.3327603593692703
+  },
+  {
+    "gzip_len": 261,
+    "theory_bits": 1666,
+    "dof": 245,
+    "residual_entropy": 1915,
+    "name": "test_normal_00121",
+    "iou": 0.338224642540977
+  },
+  {
+    "gzip_len": 120,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 3774,
+    "name": "test_normal_00122",
+    "iou": 0.23331365687059916
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 769,
+    "name": "test_normal_00123",
+    "iou": 0.2933869110332492
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 618,
+    "dof": 85,
+    "residual_entropy": 794,
+    "name": "test_normal_00124",
+    "iou": 0.1878001790898977
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1112,
+    "name": "test_normal_00125",
+    "iou": 0.2770136899076727
+  },
+  {
+    "gzip_len": 155,
+    "theory_bits": 1350,
+    "dof": 183,
+    "residual_entropy": 695,
+    "name": "test_normal_00126",
+    "iou": 0.3230205278592375
+  },
+  {
+    "gzip_len": 221,
+    "theory_bits": 1252,
+    "dof": 185,
+    "residual_entropy": 1637,
+    "name": "test_normal_00127",
+    "iou": 0.28159089369198453
+  },
+  {
+    "gzip_len": 198,
+    "theory_bits": 2364,
+    "dof": 321,
+    "residual_entropy": 1697,
+    "name": "test_normal_00128",
+    "iou": 0.3324487214464644
+  },
+  {
+    "gzip_len": 180,
+    "theory_bits": 1036,
+    "dof": 143,
+    "residual_entropy": 1786,
+    "name": "test_normal_00129",
+    "iou": 0.43132781112048013
+  },
+  {
+    "gzip_len": 220,
+    "theory_bits": 1232,
+    "dof": 179,
+    "residual_entropy": 1623,
+    "name": "test_normal_00130",
+    "iou": 0.1574606215410813
+  },
+  {
+    "gzip_len": 107,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 499,
+    "name": "test_normal_00132",
+    "iou": 0.3163211302607055
+  },
+  {
+    "gzip_len": 160,
+    "theory_bits": 1010,
+    "dof": 139,
+    "residual_entropy": 1458,
+    "name": "test_normal_00133",
+    "iou": 0.23085998670013086
+  },
+  {
+    "gzip_len": 117,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 794,
+    "name": "test_normal_00134",
+    "iou": 0.348873987854251
+  },
+  {
+    "gzip_len": 300,
+    "theory_bits": 1906,
+    "dof": 271,
+    "residual_entropy": 1896,
+    "name": "test_normal_00135",
+    "iou": 0.3368713421287571
+  },
+  {
+    "gzip_len": 150,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 680,
+    "name": "test_normal_00136",
+    "iou": 0.3009018648731275
+  },
+  {
+    "gzip_len": 152,
+    "theory_bits": 840,
+    "dof": 115,
+    "residual_entropy": 1050,
+    "name": "test_normal_00137",
+    "iou": 0.23076302412522526
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 784,
+    "dof": 107,
+    "residual_entropy": 1216,
+    "name": "test_normal_00138",
+    "iou": 0.2741438666425077
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 558,
+    "name": "test_normal_00139",
+    "iou": 0.3090408307589236
+  },
+  {
+    "gzip_len": 82,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 453,
+    "name": "test_normal_00140",
+    "iou": 0.31826081918776433
+  },
+  {
+    "gzip_len": 96,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 791,
+    "name": "test_normal_00141",
+    "iou": 0.21829225683339157
+  },
+  {
+    "gzip_len": 164,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 919,
+    "name": "test_normal_00143",
+    "iou": 0.29705327271167536
+  },
+  {
+    "gzip_len": 106,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 763,
+    "name": "test_normal_00144",
+    "iou": 0.3186439967294912
+  },
+  {
+    "gzip_len": 138,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 809,
+    "name": "test_normal_00145",
+    "iou": 0.21528712427097352
+  },
+  {
+    "gzip_len": 260,
+    "theory_bits": 1788,
+    "dof": 255,
+    "residual_entropy": 1603,
+    "name": "test_normal_00146",
+    "iou": 0.28234772047832585
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 495,
+    "name": "test_normal_00147",
+    "iou": 0.41738449490994517
+  },
+  {
+    "gzip_len": 133,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 598,
+    "name": "test_normal_00148",
+    "iou": 0.35346388020404806
+  },
+  {
+    "gzip_len": 285,
+    "theory_bits": 1646,
+    "dof": 243,
+    "residual_entropy": 2018,
+    "name": "test_normal_00149",
+    "iou": 0.26110330201474685
+  },
+  {
+    "gzip_len": 202,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 1339,
+    "name": "test_normal_00150",
+    "iou": 0.2584266990175789
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 946,
+    "dof": 133,
+    "residual_entropy": 1099,
+    "name": "test_normal_00151",
+    "iou": 0.3104908421237253
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 988,
+    "name": "test_normal_00152",
+    "iou": 0.3806699876123455
+  },
+  {
+    "gzip_len": 106,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 628,
+    "name": "test_normal_00153",
+    "iou": 0.2997273331347524
+  },
+  {
+    "gzip_len": 195,
+    "theory_bits": 1126,
+    "dof": 161,
+    "residual_entropy": 1346,
+    "name": "test_normal_00154",
+    "iou": 0.19365592817533667
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 686,
+    "dof": 97,
+    "residual_entropy": 753,
+    "name": "test_normal_00155",
+    "iou": 0.16840002755010675
+  },
+  {
+    "gzip_len": 223,
+    "theory_bits": 1306,
+    "dof": 189,
+    "residual_entropy": 1641,
+    "name": "test_normal_00156",
+    "iou": 0.19627670094936708
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 466,
+    "dof": 65,
+    "residual_entropy": 2077,
+    "name": "test_normal_00157",
+    "iou": 0.23711524695776665
+  },
+  {
+    "gzip_len": 102,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 3172,
+    "name": "test_normal_00158",
+    "iou": 0.22440363823579887
+  },
+  {
+    "gzip_len": 167,
+    "theory_bits": 922,
+    "dof": 127,
+    "residual_entropy": 1263,
+    "name": "test_normal_00159",
+    "iou": 0.10711859091621806
+  },
+  {
+    "gzip_len": 177,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 1176,
+    "name": "test_normal_00160",
+    "iou": 0.2851484549797424
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 908,
+    "name": "test_normal_00161",
+    "iou": 0.256000912252694
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 941,
+    "name": "test_normal_00162",
+    "iou": 0.2917338797575969
+  },
+  {
+    "gzip_len": 170,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 1290,
+    "name": "test_normal_00163",
+    "iou": 0.24033312042450744
+  },
+  {
+    "gzip_len": 147,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 1009,
+    "name": "test_normal_00164",
+    "iou": 0.10456452856041791
+  },
+  {
+    "gzip_len": 96,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 729,
+    "name": "test_normal_00165",
+    "iou": 0.20362778553924377
+  },
+  {
+    "gzip_len": 99,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 604,
+    "name": "test_normal_00166",
+    "iou": 0.42508125965791016
+  },
+  {
+    "gzip_len": 168,
+    "theory_bits": 1176,
+    "dof": 165,
+    "residual_entropy": 1006,
+    "name": "test_normal_00167",
+    "iou": 0.3516108232034963
+  },
+  {
+    "gzip_len": 109,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 685,
+    "name": "test_normal_00168",
+    "iou": 0.33196960841613093
+  },
+  {
+    "gzip_len": 96,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 517,
+    "name": "test_normal_00169",
+    "iou": 0.3128733718538831
+  },
+  {
+    "gzip_len": 138,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 883,
+    "name": "test_normal_00170",
+    "iou": 0.2920477778973421
+  },
+  {
+    "gzip_len": 251,
+    "theory_bits": 1668,
+    "dof": 237,
+    "residual_entropy": 1560,
+    "name": "test_normal_00171",
+    "iou": 0.2954141064268938
+  },
+  {
+    "gzip_len": 241,
+    "theory_bits": 1670,
+    "dof": 229,
+    "residual_entropy": 1528,
+    "name": "test_normal_00172",
+    "iou": 0.2883680195441241
+  },
+  {
+    "gzip_len": 232,
+    "theory_bits": 1446,
+    "dof": 207,
+    "residual_entropy": 1776,
+    "name": "test_normal_00173",
+    "iou": 0.29297601689376035
+  },
+  {
+    "gzip_len": 180,
+    "theory_bits": 978,
+    "dof": 141,
+    "residual_entropy": 1278,
+    "name": "test_normal_00174",
+    "iou": 0.1625188100474592
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 729,
+    "name": "test_normal_00175",
+    "iou": 0.2721664022563018
+  },
+  {
+    "gzip_len": 248,
+    "theory_bits": 1766,
+    "dof": 253,
+    "residual_entropy": 1908,
+    "name": "test_normal_00176",
+    "iou": 0.29906934434259325
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 581,
+    "name": "test_normal_00177",
+    "iou": 0.2886768214351257
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1826,
+    "name": "test_normal_00178",
+    "iou": 0.24629087300626862
+  },
+  {
+    "gzip_len": 255,
+    "theory_bits": 1716,
+    "dof": 249,
+    "residual_entropy": 1768,
+    "name": "test_normal_00180",
+    "iou": 0.2604124647035095
+  },
+  {
+    "gzip_len": 296,
+    "theory_bits": 2018,
+    "dof": 299,
+    "residual_entropy": 1997,
+    "name": "test_normal_00181",
+    "iou": 0.412930510254851
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 611,
+    "name": "test_normal_00182",
+    "iou": 0.35047215781160734
+  },
+  {
+    "gzip_len": 195,
+    "theory_bits": 1114,
+    "dof": 155,
+    "residual_entropy": 1790,
+    "name": "test_normal_00183",
+    "iou": 0.18229218147672235
+  },
+  {
+    "gzip_len": 334,
+    "theory_bits": 2252,
+    "dof": 325,
+    "residual_entropy": 1838,
+    "name": "test_normal_00184",
+    "iou": 0.2885764650242917
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 735,
+    "name": "test_normal_00185",
+    "iou": 0.2775327937482556
+  },
+  {
+    "gzip_len": 329,
+    "theory_bits": 2374,
+    "dof": 337,
+    "residual_entropy": 2267,
+    "name": "test_normal_00186",
+    "iou": 0.27466389142578
+  },
+  {
+    "gzip_len": 102,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 1639,
+    "name": "test_normal_00187",
+    "iou": 0.29409551374819104
+  },
+  {
+    "gzip_len": 341,
+    "theory_bits": 2180,
+    "dof": 321,
+    "residual_entropy": 2203,
+    "name": "test_normal_00188",
+    "iou": 0.2593044539353264
+  },
+  {
+    "gzip_len": 284,
+    "theory_bits": 1770,
+    "dof": 271,
+    "residual_entropy": 2265,
+    "name": "test_normal_00189",
+    "iou": 0.33891655349328503
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 811,
+    "name": "test_normal_00190",
+    "iou": 0.30937156447017117
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 739,
+    "name": "test_normal_00191",
+    "iou": 0.31929259819027617
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 1118,
+    "dof": 159,
+    "residual_entropy": 891,
+    "name": "test_normal_00192",
+    "iou": 0.21976432552005787
+  },
+  {
+    "gzip_len": 316,
+    "theory_bits": 2134,
+    "dof": 311,
+    "residual_entropy": 1950,
+    "name": "test_normal_00193",
+    "iou": 0.31148198265924926
+  },
+  {
+    "gzip_len": 255,
+    "theory_bits": 1528,
+    "dof": 219,
+    "residual_entropy": 1685,
+    "name": "test_normal_00194",
+    "iou": 0.2476457572171049
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 557,
+    "name": "test_normal_00195",
+    "iou": 0.3190880927794106
+  },
+  {
+    "gzip_len": 256,
+    "theory_bits": 1586,
+    "dof": 225,
+    "residual_entropy": 1654,
+    "name": "test_normal_00196",
+    "iou": 0.26342319191519853
+  },
+  {
+    "gzip_len": 218,
+    "theory_bits": 1484,
+    "dof": 205,
+    "residual_entropy": 1456,
+    "name": "test_normal_00197",
+    "iou": 0.4463698911480797
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 434,
+    "name": "test_normal_00198",
+    "iou": 0.34758352660941516
+  },
+  {
+    "gzip_len": 143,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 693,
+    "name": "test_normal_00199",
+    "iou": 0.3021827816797746
+  },
+  {
+    "gzip_len": 260,
+    "theory_bits": 1776,
+    "dof": 247,
+    "residual_entropy": 1613,
+    "name": "test_normal_00200",
+    "iou": 0.3952967051558601
+  },
+  {
+    "gzip_len": 294,
+    "theory_bits": 1930,
+    "dof": 277,
+    "residual_entropy": 1871,
+    "name": "test_normal_00201",
+    "iou": 0.3053211468636534
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 572,
+    "name": "test_normal_00202",
+    "iou": 0.43275522366276664
+  },
+  {
+    "gzip_len": 260,
+    "theory_bits": 1636,
+    "dof": 229,
+    "residual_entropy": 1701,
+    "name": "test_normal_00203",
+    "iou": 0.26064522351352654
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 760,
+    "name": "test_normal_00204",
+    "iou": 0.26055905705164933
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 495,
+    "name": "test_normal_00205",
+    "iou": 0.2643884512218303
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 826,
+    "name": "test_normal_00206",
+    "iou": 0.3360994278352469
+  },
+  {
+    "gzip_len": 188,
+    "theory_bits": 1160,
+    "dof": 161,
+    "residual_entropy": 1091,
+    "name": "test_normal_00207",
+    "iou": 0.26283523289864535
+  },
+  {
+    "gzip_len": 173,
+    "theory_bits": 914,
+    "dof": 127,
+    "residual_entropy": 1873,
+    "name": "test_normal_00208",
+    "iou": 0.2824799632446781
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 548,
+    "name": "test_normal_00209",
+    "iou": 0.3191280074438389
+  },
+  {
+    "gzip_len": 189,
+    "theory_bits": 946,
+    "dof": 133,
+    "residual_entropy": 1185,
+    "name": "test_normal_00210",
+    "iou": 0.2302025782688766
+  },
+  {
+    "gzip_len": 160,
+    "theory_bits": 888,
+    "dof": 123,
+    "residual_entropy": 1587,
+    "name": "test_normal_00211",
+    "iou": 0.2226263605992025
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 817,
+    "name": "test_normal_00212",
+    "iou": 0.3188179419525066
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 735,
+    "name": "test_normal_00213",
+    "iou": 0.2676874686005111
+  },
+  {
+    "gzip_len": 147,
+    "theory_bits": 916,
+    "dof": 129,
+    "residual_entropy": 931,
+    "name": "test_normal_00214",
+    "iou": 0.15695733742660137
+  },
+  {
+    "gzip_len": 308,
+    "theory_bits": 1888,
+    "dof": 269,
+    "residual_entropy": 2041,
+    "name": "test_normal_00215",
+    "iou": 0.2747221801009466
+  },
+  {
+    "gzip_len": 147,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 651,
+    "name": "test_normal_00216",
+    "iou": 0.4174986346258875
+  },
+  {
+    "gzip_len": 152,
+    "theory_bits": 1032,
+    "dof": 141,
+    "residual_entropy": 823,
+    "name": "test_normal_00217",
+    "iou": 0.44511793385162735
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 746,
+    "name": "test_normal_00218",
+    "iou": 0.3152604146255438
+  },
+  {
+    "gzip_len": 271,
+    "theory_bits": 1790,
+    "dof": 259,
+    "residual_entropy": 2031,
+    "name": "test_normal_00219",
+    "iou": 0.2522908998603884
+  },
+  {
+    "gzip_len": 262,
+    "theory_bits": 1758,
+    "dof": 251,
+    "residual_entropy": 1827,
+    "name": "test_normal_00220",
+    "iou": 0.25891891891891894
+  },
+  {
+    "gzip_len": 130,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 732,
+    "name": "test_normal_00221",
+    "iou": 0.3119177765801832
+  },
+  {
+    "gzip_len": 159,
+    "theory_bits": 1032,
+    "dof": 141,
+    "residual_entropy": 1659,
+    "name": "test_normal_00222",
+    "iou": 0.358375019628076
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1701,
+    "name": "test_normal_00223",
+    "iou": 0.19597650361282945
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 663,
+    "name": "test_normal_00224",
+    "iou": 0.29434274485469025
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 692,
+    "name": "test_normal_00225",
+    "iou": 0.3354526248654682
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 846,
+    "name": "test_normal_00226",
+    "iou": 0.3844744593720813
+  },
+  {
+    "gzip_len": 260,
+    "theory_bits": 1652,
+    "dof": 233,
+    "residual_entropy": 1878,
+    "name": "test_normal_00227",
+    "iou": 0.2626998391826696
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 736,
+    "dof": 101,
+    "residual_entropy": 1756,
+    "name": "test_normal_00228",
+    "iou": 0.18789569947943535
+  },
+  {
+    "gzip_len": 120,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 616,
+    "name": "test_normal_00229",
+    "iou": 0.3200976364251535
+  },
+  {
+    "gzip_len": 85,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 526,
+    "name": "test_normal_00230",
+    "iou": 0.4092016544846733
+  },
+  {
+    "gzip_len": 213,
+    "theory_bits": 1296,
+    "dof": 179,
+    "residual_entropy": 1363,
+    "name": "test_normal_00231",
+    "iou": 0.21806038680951717
+  },
+  {
+    "gzip_len": 127,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 631,
+    "name": "test_normal_00232",
+    "iou": 0.3983033383706553
+  },
+  {
+    "gzip_len": 241,
+    "theory_bits": 1554,
+    "dof": 217,
+    "residual_entropy": 1540,
+    "name": "test_normal_00233",
+    "iou": 0.2600856172351217
+  },
+  {
+    "gzip_len": 130,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 618,
+    "name": "test_normal_00234",
+    "iou": 0.31660204441311246
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 770,
+    "name": "test_normal_00235",
+    "iou": 0.29051463991517823
+  },
+  {
+    "gzip_len": 216,
+    "theory_bits": 1414,
+    "dof": 199,
+    "residual_entropy": 1405,
+    "name": "test_normal_00236",
+    "iou": 0.27883641502767637
+  },
+  {
+    "gzip_len": 302,
+    "theory_bits": 2004,
+    "dof": 287,
+    "residual_entropy": 2010,
+    "name": "test_normal_00237",
+    "iou": 0.27981899230041873
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 569,
+    "name": "test_normal_00238",
+    "iou": 0.29970821975659384
+  },
+  {
+    "gzip_len": 90,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 746,
+    "name": "test_normal_00239",
+    "iou": 0.08583565865644913
+  },
+  {
+    "gzip_len": 127,
+    "theory_bits": 1350,
+    "dof": 183,
+    "residual_entropy": 734,
+    "name": "test_normal_00240",
+    "iou": 0.35083152566883585
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 774,
+    "name": "test_normal_00241",
+    "iou": 0.3135105382657157
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 594,
+    "name": "test_normal_00242",
+    "iou": 0.26454327187823523
+  },
+  {
+    "gzip_len": 302,
+    "theory_bits": 1878,
+    "dof": 275,
+    "residual_entropy": 2001,
+    "name": "test_normal_00243",
+    "iou": 0.3305578011317704
+  },
+  {
+    "gzip_len": 279,
+    "theory_bits": 1636,
+    "dof": 243,
+    "residual_entropy": 1832,
+    "name": "test_normal_00244",
+    "iou": 0.25237350608734505
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 768,
+    "name": "test_normal_00245",
+    "iou": 0.34094024810245094
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 880,
+    "name": "test_normal_00246",
+    "iou": 0.25404598256439537
+  },
+  {
+    "gzip_len": 162,
+    "theory_bits": 936,
+    "dof": 129,
+    "residual_entropy": 1515,
+    "name": "test_normal_00247",
+    "iou": 0.18465033971992223
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 1350,
+    "dof": 183,
+    "residual_entropy": 612,
+    "name": "test_normal_00248",
+    "iou": 0.38974283722807146
+  },
+  {
+    "gzip_len": 164,
+    "theory_bits": 1300,
+    "dof": 179,
+    "residual_entropy": 888,
+    "name": "test_normal_00249",
+    "iou": 0.33240683549516165
+  },
+  {
+    "gzip_len": 179,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1165,
+    "name": "test_normal_00250",
+    "iou": 0.15549888615312463
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 922,
+    "dof": 127,
+    "residual_entropy": 860,
+    "name": "test_normal_00251",
+    "iou": 0.20424378817801864
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 840,
+    "dof": 115,
+    "residual_entropy": 772,
+    "name": "test_normal_00252",
+    "iou": 0.39613940130343533
+  },
+  {
+    "gzip_len": 227,
+    "theory_bits": 1396,
+    "dof": 203,
+    "residual_entropy": 1347,
+    "name": "test_normal_00253",
+    "iou": 0.27694549053025097
+  },
+  {
+    "gzip_len": 139,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 843,
+    "name": "test_normal_00254",
+    "iou": 0.25277489327333563
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 736,
+    "dof": 101,
+    "residual_entropy": 779,
+    "name": "test_normal_00255",
+    "iou": 0.36443731266462803
+  },
+  {
+    "gzip_len": 255,
+    "theory_bits": 1718,
+    "dof": 241,
+    "residual_entropy": 2059,
+    "name": "test_normal_00256",
+    "iou": 0.30630694760820043
+  },
+  {
+    "gzip_len": 277,
+    "theory_bits": 1628,
+    "dof": 241,
+    "residual_entropy": 2169,
+    "name": "test_normal_00257",
+    "iou": 0.2671768584699059
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 507,
+    "name": "test_normal_00258",
+    "iou": 0.3997164189024525
+  },
+  {
+    "gzip_len": 139,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 803,
+    "name": "test_normal_00259",
+    "iou": 0.28827148243699147
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 650,
+    "name": "test_normal_00261",
+    "iou": 0.39016477200153277
+  },
+  {
+    "gzip_len": 143,
+    "theory_bits": 740,
+    "dof": 103,
+    "residual_entropy": 3631,
+    "name": "test_normal_00262",
+    "iou": 0.2279574211689094
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 726,
+    "dof": 101,
+    "residual_entropy": 3183,
+    "name": "test_normal_00263",
+    "iou": 0.2748515731656983
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 636,
+    "name": "test_normal_00264",
+    "iou": 0.3045018677552278
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 3547,
+    "name": "test_normal_00265",
+    "iou": 0.1837761497042987
+  },
+  {
+    "gzip_len": 234,
+    "theory_bits": 1628,
+    "dof": 227,
+    "residual_entropy": 1716,
+    "name": "test_normal_00266",
+    "iou": 0.33435722411831625
+  },
+  {
+    "gzip_len": 207,
+    "theory_bits": 1208,
+    "dof": 173,
+    "residual_entropy": 2582,
+    "name": "test_normal_00267",
+    "iou": 0.24910545671404433
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 1746,
+    "name": "test_normal_00268",
+    "iou": 0.2617541753317754
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 794,
+    "name": "test_normal_00269",
+    "iou": 0.20174441531930687
+  },
+  {
+    "gzip_len": 91,
+    "theory_bits": 388,
+    "dof": 53,
+    "residual_entropy": 4101,
+    "name": "test_normal_00270",
+    "iou": 0.3302130406714009
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 793,
+    "name": "test_normal_00271",
+    "iou": 0.5028036471792872
+  },
+  {
+    "gzip_len": 159,
+    "theory_bits": 966,
+    "dof": 135,
+    "residual_entropy": 1042,
+    "name": "test_normal_00272",
+    "iou": 0.34089537499314204
+  },
+  {
+    "gzip_len": 267,
+    "theory_bits": 1698,
+    "dof": 239,
+    "residual_entropy": 1827,
+    "name": "test_normal_00273",
+    "iou": 0.2931479325067927
+  },
+  {
+    "gzip_len": 147,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 989,
+    "name": "test_normal_00274",
+    "iou": 0.37786336914656393
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 1064,
+    "name": "test_normal_00275",
+    "iou": 0.2728673111654095
+  },
+  {
+    "gzip_len": 139,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 825,
+    "name": "test_normal_00276",
+    "iou": 0.36276933945602263
+  },
+  {
+    "gzip_len": 166,
+    "theory_bits": 1572,
+    "dof": 213,
+    "residual_entropy": 834,
+    "name": "test_normal_00277",
+    "iou": 0.34361211558239063
+  },
+  {
+    "gzip_len": 176,
+    "theory_bits": 1506,
+    "dof": 205,
+    "residual_entropy": 1013,
+    "name": "test_normal_00278",
+    "iou": 0.31842908578584844
+  },
+  {
+    "gzip_len": 174,
+    "theory_bits": 1136,
+    "dof": 155,
+    "residual_entropy": 1124,
+    "name": "test_normal_00279",
+    "iou": 0.17364310034047667
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 812,
+    "name": "test_normal_00280",
+    "iou": 0.3294572595256767
+  },
+  {
+    "gzip_len": 208,
+    "theory_bits": 1458,
+    "dof": 201,
+    "residual_entropy": 1859,
+    "name": "test_normal_00281",
+    "iou": 0.328636058618525
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 754,
+    "name": "test_normal_00282",
+    "iou": 0.23383550311316237
+  },
+  {
+    "gzip_len": 152,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 702,
+    "name": "test_normal_00283",
+    "iou": 0.3157343479469038
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 642,
+    "dof": 91,
+    "residual_entropy": 960,
+    "name": "test_normal_00284",
+    "iou": 0.4767072696643774
+  },
+  {
+    "gzip_len": 268,
+    "theory_bits": 1800,
+    "dof": 253,
+    "residual_entropy": 1731,
+    "name": "test_normal_00285",
+    "iou": 0.33371082498338217
+  },
+  {
+    "gzip_len": 305,
+    "theory_bits": 2056,
+    "dof": 317,
+    "residual_entropy": 2406,
+    "name": "test_normal_00286",
+    "iou": 0.302536231884058
+  },
+  {
+    "gzip_len": 181,
+    "theory_bits": 1178,
+    "dof": 163,
+    "residual_entropy": 1123,
+    "name": "test_normal_00287",
+    "iou": 0.23126542778631642
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1144,
+    "dof": 157,
+    "residual_entropy": 588,
+    "name": "test_normal_00288",
+    "iou": 0.3116415134548695
+  },
+  {
+    "gzip_len": 170,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1258,
+    "name": "test_normal_00289",
+    "iou": 0.24156603671413873
+  },
+  {
+    "gzip_len": 231,
+    "theory_bits": 1260,
+    "dof": 183,
+    "residual_entropy": 1592,
+    "name": "test_normal_00290",
+    "iou": 0.3326307842335399
+  },
+  {
+    "gzip_len": 176,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 1140,
+    "name": "test_normal_00291",
+    "iou": 0.12616645832727696
+  },
+  {
+    "gzip_len": 173,
+    "theory_bits": 884,
+    "dof": 121,
+    "residual_entropy": 1696,
+    "name": "test_normal_00292",
+    "iou": 0.32017316017316017
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 765,
+    "name": "test_normal_00293",
+    "iou": 0.3151459795532481
+  },
+  {
+    "gzip_len": 246,
+    "theory_bits": 1436,
+    "dof": 213,
+    "residual_entropy": 1886,
+    "name": "test_normal_00294",
+    "iou": 0.2501468147580748
+  },
+  {
+    "gzip_len": 130,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 659,
+    "name": "test_normal_00295",
+    "iou": 0.3187790051637362
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 664,
+    "name": "test_normal_00296",
+    "iou": 0.31442237948677737
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 844,
+    "name": "test_normal_00297",
+    "iou": 0.16912249255344386
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 1058,
+    "dof": 145,
+    "residual_entropy": 1515,
+    "name": "test_normal_00298",
+    "iou": 0.34049836034181485
+  },
+  {
+    "gzip_len": 249,
+    "theory_bits": 1568,
+    "dof": 229,
+    "residual_entropy": 1995,
+    "name": "test_normal_00299",
+    "iou": 0.28407639923387956
+  },
+  {
+    "gzip_len": 180,
+    "theory_bits": 988,
+    "dof": 135,
+    "residual_entropy": 1086,
+    "name": "test_normal_00300",
+    "iou": 0.20249120207445823
+  },
+  {
+    "gzip_len": 250,
+    "theory_bits": 1656,
+    "dof": 251,
+    "residual_entropy": 1806,
+    "name": "test_normal_00301",
+    "iou": 0.21513864601548838
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 685,
+    "name": "test_normal_00302",
+    "iou": 0.34293397072004783
+  },
+  {
+    "gzip_len": 223,
+    "theory_bits": 1236,
+    "dof": 181,
+    "residual_entropy": 1398,
+    "name": "test_normal_00303",
+    "iou": 0.2872842315590831
+  },
+  {
+    "gzip_len": 364,
+    "theory_bits": 2356,
+    "dof": 345,
+    "residual_entropy": 2261,
+    "name": "test_normal_00304",
+    "iou": 0.34645525788226716
+  },
+  {
+    "gzip_len": 87,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 517,
+    "name": "test_normal_00305",
+    "iou": 0.58503861003861
+  },
+  {
+    "gzip_len": 104,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 1761,
+    "name": "test_normal_00306",
+    "iou": 0.26788702398458497
+  },
+  {
+    "gzip_len": 198,
+    "theory_bits": 1200,
+    "dof": 171,
+    "residual_entropy": 1293,
+    "name": "test_normal_00307",
+    "iou": 0.20713654441007512
+  },
+  {
+    "gzip_len": 96,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 2146,
+    "name": "test_normal_00308",
+    "iou": 0.2601902173913043
+  },
+  {
+    "gzip_len": 176,
+    "theory_bits": 1308,
+    "dof": 181,
+    "residual_entropy": 883,
+    "name": "test_normal_00309",
+    "iou": 0.32208430574774366
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 704,
+    "name": "test_normal_00310",
+    "iou": 0.34500506098920897
+  },
+  {
+    "gzip_len": 95,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 579,
+    "name": "test_normal_00311",
+    "iou": 0.2198656272678325
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 683,
+    "name": "test_normal_00312",
+    "iou": 0.2764325812943544
+  },
+  {
+    "gzip_len": 130,
+    "theory_bits": 564,
+    "dof": 81,
+    "residual_entropy": 2283,
+    "name": "test_normal_00313",
+    "iou": 0.131502742479474
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 672,
+    "name": "test_normal_00314",
+    "iou": 0.3505736183177036
+  },
+  {
+    "gzip_len": 93,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 470,
+    "name": "test_normal_00315",
+    "iou": 0.4977717985369545
+  },
+  {
+    "gzip_len": 138,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 720,
+    "name": "test_normal_00316",
+    "iou": 0.3165764372260892
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 709,
+    "name": "test_normal_00317",
+    "iou": 0.29380295989691124
+  },
+  {
+    "gzip_len": 246,
+    "theory_bits": 1744,
+    "dof": 239,
+    "residual_entropy": 1586,
+    "name": "test_normal_00318",
+    "iou": 0.3129617460222634
+  },
+  {
+    "gzip_len": 65,
+    "theory_bits": 240,
+    "dof": 33,
+    "residual_entropy": 4107,
+    "name": "test_normal_00319",
+    "iou": 0.05572372891826775
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 1006,
+    "dof": 137,
+    "residual_entropy": 2434,
+    "name": "test_normal_00320",
+    "iou": 0.21762030165190327
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 801,
+    "name": "test_normal_00321",
+    "iou": 0.2751361015689347
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 572,
+    "name": "test_normal_00322",
+    "iou": 0.38272870999444514
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 569,
+    "name": "test_normal_00323",
+    "iou": 0.1987253903196001
+  },
+  {
+    "gzip_len": 161,
+    "theory_bits": 938,
+    "dof": 131,
+    "residual_entropy": 1160,
+    "name": "test_normal_00324",
+    "iou": 0.26110520184369146
+  },
+  {
+    "gzip_len": 270,
+    "theory_bits": 1502,
+    "dof": 213,
+    "residual_entropy": 1912,
+    "name": "test_normal_00325",
+    "iou": 0.2867075478149862
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 739,
+    "name": "test_normal_00326",
+    "iou": 0.3232377824433035
+  },
+  {
+    "gzip_len": 173,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1845,
+    "name": "test_normal_00327",
+    "iou": 0.16958237346896882
+  },
+  {
+    "gzip_len": 142,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 770,
+    "name": "test_normal_00328",
+    "iou": 0.2976104562585198
+  },
+  {
+    "gzip_len": 172,
+    "theory_bits": 1210,
+    "dof": 165,
+    "residual_entropy": 3756,
+    "name": "test_normal_00329",
+    "iou": 0.3160602313874415
+  },
+  {
+    "gzip_len": 155,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 868,
+    "name": "test_normal_00330",
+    "iou": 0.3334573544523582
+  },
+  {
+    "gzip_len": 153,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 711,
+    "name": "test_normal_00331",
+    "iou": 0.3456457220384974
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 661,
+    "name": "test_normal_00332",
+    "iou": 0.3346376001490591
+  },
+  {
+    "gzip_len": 175,
+    "theory_bits": 1052,
+    "dof": 151,
+    "residual_entropy": 1254,
+    "name": "test_normal_00333",
+    "iou": 0.18407900283013187
+  },
+  {
+    "gzip_len": 126,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 739,
+    "name": "test_normal_00334",
+    "iou": 0.1436811133943583
+  },
+  {
+    "gzip_len": 106,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 584,
+    "name": "test_normal_00335",
+    "iou": 0.3062898532780288
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 695,
+    "name": "test_normal_00336",
+    "iou": 0.2572047572837444
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 1937,
+    "name": "test_normal_00337",
+    "iou": 0.3033378120359239
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 640,
+    "name": "test_normal_00338",
+    "iou": 0.32949198500677884
+  },
+  {
+    "gzip_len": 200,
+    "theory_bits": 1390,
+    "dof": 193,
+    "residual_entropy": 1201,
+    "name": "test_normal_00339",
+    "iou": 0.3475908096773466
+  },
+  {
+    "gzip_len": 117,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 743,
+    "name": "test_normal_00340",
+    "iou": 0.10963555421414019
+  },
+  {
+    "gzip_len": 150,
+    "theory_bits": 864,
+    "dof": 121,
+    "residual_entropy": 1040,
+    "name": "test_normal_00341",
+    "iou": 0.12796816839943526
+  },
+  {
+    "gzip_len": 150,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 1018,
+    "name": "test_normal_00342",
+    "iou": 0.26468560397131824
+  },
+  {
+    "gzip_len": 232,
+    "theory_bits": 1346,
+    "dof": 191,
+    "residual_entropy": 1854,
+    "name": "test_normal_00343",
+    "iou": 0.2964540745962181
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 665,
+    "name": "test_normal_00344",
+    "iou": 0.311044012077826
+  },
+  {
+    "gzip_len": 94,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 757,
+    "name": "test_normal_00345",
+    "iou": 0.366042549314382
+  },
+  {
+    "gzip_len": 242,
+    "theory_bits": 1754,
+    "dof": 241,
+    "residual_entropy": 1583,
+    "name": "test_normal_00346",
+    "iou": 0.3739098334179318
+  },
+  {
+    "gzip_len": 110,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 501,
+    "name": "test_normal_00347",
+    "iou": 0.3264086795660217
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1049,
+    "name": "test_normal_00348",
+    "iou": 0.2700974239435778
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 752,
+    "name": "test_normal_00349",
+    "iou": 0.24134266407330915
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 548,
+    "name": "test_normal_00350",
+    "iou": 0.38081797987717236
+  },
+  {
+    "gzip_len": 292,
+    "theory_bits": 1906,
+    "dof": 271,
+    "residual_entropy": 1890,
+    "name": "test_normal_00351",
+    "iou": 0.1975123537610339
+  },
+  {
+    "gzip_len": 196,
+    "theory_bits": 1166,
+    "dof": 167,
+    "residual_entropy": 1360,
+    "name": "test_normal_00352",
+    "iou": 0.23979288025889967
+  },
+  {
+    "gzip_len": 127,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 592,
+    "name": "test_normal_00353",
+    "iou": 0.48521480379393717
+  },
+  {
+    "gzip_len": 286,
+    "theory_bits": 1838,
+    "dof": 271,
+    "residual_entropy": 2305,
+    "name": "test_normal_00354",
+    "iou": 0.29828187250996013
+  },
+  {
+    "gzip_len": 242,
+    "theory_bits": 1472,
+    "dof": 205,
+    "residual_entropy": 1633,
+    "name": "test_normal_00355",
+    "iou": 0.16333735735598934
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 728,
+    "name": "test_normal_00356",
+    "iou": 0.3017369443492172
+  },
+  {
+    "gzip_len": 97,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 2003,
+    "name": "test_normal_00357",
+    "iou": 0.21796078231898064
+  },
+  {
+    "gzip_len": 188,
+    "theory_bits": 1058,
+    "dof": 145,
+    "residual_entropy": 1809,
+    "name": "test_normal_00359",
+    "iou": 0.11836521132492298
+  },
+  {
+    "gzip_len": 288,
+    "theory_bits": 1748,
+    "dof": 255,
+    "residual_entropy": 2095,
+    "name": "test_normal_00360",
+    "iou": 0.3584338110765653
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1247,
+    "name": "test_normal_00361",
+    "iou": 0.3581024950585809
+  },
+  {
+    "gzip_len": 139,
+    "theory_bits": 922,
+    "dof": 127,
+    "residual_entropy": 709,
+    "name": "test_normal_00362",
+    "iou": 0.3239306358381503
+  },
+  {
+    "gzip_len": 171,
+    "theory_bits": 1180,
+    "dof": 161,
+    "residual_entropy": 1516,
+    "name": "test_normal_00363",
+    "iou": 0.31599297012302285
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 988,
+    "dof": 135,
+    "residual_entropy": 1996,
+    "name": "test_normal_00364",
+    "iou": 0.21435960645345895
+  },
+  {
+    "gzip_len": 128,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 877,
+    "name": "test_normal_00365",
+    "iou": 0.18913328825424605
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 706,
+    "name": "test_normal_00366",
+    "iou": 0.280075443815746
+  },
+  {
+    "gzip_len": 98,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 872,
+    "name": "test_normal_00367",
+    "iou": 0.28390196827439235
+  },
+  {
+    "gzip_len": 172,
+    "theory_bits": 892,
+    "dof": 123,
+    "residual_entropy": 1012,
+    "name": "test_normal_00368",
+    "iou": 0.3271751914856995
+  },
+  {
+    "gzip_len": 96,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 492,
+    "name": "test_normal_00369",
+    "iou": 0.2576662977990901
+  },
+  {
+    "gzip_len": 286,
+    "theory_bits": 1920,
+    "dof": 283,
+    "residual_entropy": 2153,
+    "name": "test_normal_00370",
+    "iou": 0.27419942285602217
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 571,
+    "name": "test_normal_00371",
+    "iou": 0.2896864523762572
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 760,
+    "name": "test_normal_00372",
+    "iou": 0.23753734251201455
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 749,
+    "name": "test_normal_00373",
+    "iou": 0.5236276139210676
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 594,
+    "name": "test_normal_00374",
+    "iou": 0.4631710362047441
+  },
+  {
+    "gzip_len": 237,
+    "theory_bits": 1536,
+    "dof": 221,
+    "residual_entropy": 2030,
+    "name": "test_normal_00375",
+    "iou": 0.26761039713982027
+  },
+  {
+    "gzip_len": 107,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 463,
+    "name": "test_normal_00376",
+    "iou": 0.3557651285505782
+  },
+  {
+    "gzip_len": 139,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1654,
+    "name": "test_normal_00377",
+    "iou": 0.2772871258050305
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 789,
+    "name": "test_normal_00378",
+    "iou": 0.2984642277437882
+  },
+  {
+    "gzip_len": 147,
+    "theory_bits": 782,
+    "dof": 109,
+    "residual_entropy": 807,
+    "name": "test_normal_00379",
+    "iou": 0.09356660999287007
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 2106,
+    "name": "test_normal_00380",
+    "iou": 0.117229506650316
+  },
+  {
+    "gzip_len": 104,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 3246,
+    "name": "test_normal_00381",
+    "iou": 0.1994742539044379
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 799,
+    "name": "test_normal_00382",
+    "iou": 0.1775034140631532
+  },
+  {
+    "gzip_len": 278,
+    "theory_bits": 1764,
+    "dof": 261,
+    "residual_entropy": 2126,
+    "name": "test_normal_00383",
+    "iou": 0.32680639823496965
+  },
+  {
+    "gzip_len": 159,
+    "theory_bits": 904,
+    "dof": 131,
+    "residual_entropy": 833,
+    "name": "test_normal_00384",
+    "iou": 0.3931043005437469
+  },
+  {
+    "gzip_len": 260,
+    "theory_bits": 1628,
+    "dof": 245,
+    "residual_entropy": 2031,
+    "name": "test_normal_00385",
+    "iou": 0.2443734928998839
+  },
+  {
+    "gzip_len": 167,
+    "theory_bits": 944,
+    "dof": 141,
+    "residual_entropy": 5395,
+    "name": "test_normal_00386",
+    "iou": 0.19552327305069672
+  },
+  {
+    "gzip_len": 131,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1526,
+    "name": "test_normal_00387",
+    "iou": 0.1280823837100691
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 611,
+    "name": "test_normal_00388",
+    "iou": 0.29639826937124236
+  },
+  {
+    "gzip_len": 237,
+    "theory_bits": 1528,
+    "dof": 219,
+    "residual_entropy": 1758,
+    "name": "test_normal_00389",
+    "iou": 0.1968944099378882
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 771,
+    "name": "test_normal_00390",
+    "iou": 0.25672840399363334
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 986,
+    "name": "test_normal_00391",
+    "iou": 0.23149498005776373
+  },
+  {
+    "gzip_len": 93,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 425,
+    "name": "test_normal_00392",
+    "iou": 0.42951388888888886
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 512,
+    "name": "test_normal_00393",
+    "iou": 0.3102552432965449
+  },
+  {
+    "gzip_len": 287,
+    "theory_bits": 1862,
+    "dof": 277,
+    "residual_entropy": 2376,
+    "name": "test_normal_00394",
+    "iou": 0.23725541600133462
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 566,
+    "name": "test_normal_00395",
+    "iou": 0.3544521625988961
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 1106,
+    "dof": 151,
+    "residual_entropy": 903,
+    "name": "test_normal_00396",
+    "iou": 0.24004792130816763
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 694,
+    "name": "test_normal_00397",
+    "iou": 0.3074420803782506
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 690,
+    "name": "test_normal_00398",
+    "iou": 0.3406806667756169
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 546,
+    "name": "test_normal_00399",
+    "iou": 0.3898090095314029
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 773,
+    "name": "test_normal_00400",
+    "iou": 0.33219310344827585
+  },
+  {
+    "gzip_len": 268,
+    "theory_bits": 1718,
+    "dof": 243,
+    "residual_entropy": 1705,
+    "name": "test_normal_00401",
+    "iou": 0.3237080646668536
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 1484,
+    "dof": 203,
+    "residual_entropy": 901,
+    "name": "test_normal_00402",
+    "iou": 0.3654254110159861
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 724,
+    "name": "test_normal_00403",
+    "iou": 0.3202475685234306
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 627,
+    "name": "test_normal_00404",
+    "iou": 0.3351153140982341
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 562,
+    "name": "test_normal_00405",
+    "iou": 0.326513383324229
+  },
+  {
+    "gzip_len": 153,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 1181,
+    "name": "test_normal_00406",
+    "iou": 0.2326637382162776
+  },
+  {
+    "gzip_len": 285,
+    "theory_bits": 1854,
+    "dof": 275,
+    "residual_entropy": 2347,
+    "name": "test_normal_00407",
+    "iou": 0.28328957239309827
+  },
+  {
+    "gzip_len": 173,
+    "theory_bits": 914,
+    "dof": 125,
+    "residual_entropy": 1207,
+    "name": "test_normal_00408",
+    "iou": 0.20259458368037153
+  },
+  {
+    "gzip_len": 206,
+    "theory_bits": 1480,
+    "dof": 207,
+    "residual_entropy": 987,
+    "name": "test_normal_00409",
+    "iou": 0.24608420750107773
+  },
+  {
+    "gzip_len": 217,
+    "theory_bits": 1522,
+    "dof": 209,
+    "residual_entropy": 1416,
+    "name": "test_normal_00410",
+    "iou": 0.2554948249796488
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 777,
+    "name": "test_normal_00411",
+    "iou": 0.2644772788487437
+  },
+  {
+    "gzip_len": 159,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 998,
+    "name": "test_normal_00412",
+    "iou": 0.27551744005673007
+  },
+  {
+    "gzip_len": 275,
+    "theory_bits": 1888,
+    "dof": 263,
+    "residual_entropy": 2022,
+    "name": "test_normal_00413",
+    "iou": 0.3668907905460473
+  },
+  {
+    "gzip_len": 171,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 965,
+    "name": "test_normal_00414",
+    "iou": 0.2811371564967256
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 704,
+    "name": "test_normal_00415",
+    "iou": 0.3813296940563002
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 836,
+    "dof": 115,
+    "residual_entropy": 1044,
+    "name": "test_normal_00416",
+    "iou": 0.2550828411644802
+  },
+  {
+    "gzip_len": 180,
+    "theory_bits": 1102,
+    "dof": 155,
+    "residual_entropy": 1140,
+    "name": "test_normal_00417",
+    "iou": 0.273425202286598
+  },
+  {
+    "gzip_len": 195,
+    "theory_bits": 1180,
+    "dof": 161,
+    "residual_entropy": 1662,
+    "name": "test_normal_00418",
+    "iou": 0.41095146509786173
+  },
+  {
+    "gzip_len": 263,
+    "theory_bits": 1624,
+    "dof": 243,
+    "residual_entropy": 2016,
+    "name": "test_normal_00419",
+    "iou": 0.29883078921727835
+  },
+  {
+    "gzip_len": 99,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 755,
+    "name": "test_normal_00420",
+    "iou": 0.2756434166355837
+  },
+  {
+    "gzip_len": 257,
+    "theory_bits": 1634,
+    "dof": 237,
+    "residual_entropy": 1794,
+    "name": "test_normal_00421",
+    "iou": 0.31404121727682416
+  },
+  {
+    "gzip_len": 94,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 709,
+    "name": "test_normal_00422",
+    "iou": 0.2540079821416492
+  },
+  {
+    "gzip_len": 172,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 868,
+    "name": "test_normal_00423",
+    "iou": 0.34419855434894314
+  },
+  {
+    "gzip_len": 142,
+    "theory_bits": 1070,
+    "dof": 147,
+    "residual_entropy": 714,
+    "name": "test_normal_00424",
+    "iou": 0.31688160170003543
+  },
+  {
+    "gzip_len": 111,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 629,
+    "name": "test_normal_00425",
+    "iou": 0.31868177052281
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1623,
+    "name": "test_normal_00426",
+    "iou": 0.2928656328606573
+  },
+  {
+    "gzip_len": 234,
+    "theory_bits": 1372,
+    "dof": 197,
+    "residual_entropy": 1915,
+    "name": "test_normal_00428",
+    "iou": 0.2796917199130492
+  },
+  {
+    "gzip_len": 311,
+    "theory_bits": 2232,
+    "dof": 327,
+    "residual_entropy": 2047,
+    "name": "test_normal_00429",
+    "iou": 0.2410036565376371
+  },
+  {
+    "gzip_len": 234,
+    "theory_bits": 1578,
+    "dof": 221,
+    "residual_entropy": 3158,
+    "name": "test_normal_00430",
+    "iou": 0.31336791032290445
+  },
+  {
+    "gzip_len": 211,
+    "theory_bits": 1176,
+    "dof": 167,
+    "residual_entropy": 1442,
+    "name": "test_normal_00431",
+    "iou": 0.28008539188777065
+  },
+  {
+    "gzip_len": 181,
+    "theory_bits": 824,
+    "dof": 121,
+    "residual_entropy": 3864,
+    "name": "test_normal_00432",
+    "iou": 0.17497993349386537
+  },
+  {
+    "gzip_len": 319,
+    "theory_bits": 1984,
+    "dof": 289,
+    "residual_entropy": 2208,
+    "name": "test_normal_00433",
+    "iou": 0.30360137905329854
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 640,
+    "name": "test_normal_00434",
+    "iou": 0.38517943409247757
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 766,
+    "dof": 105,
+    "residual_entropy": 1106,
+    "name": "test_normal_00435",
+    "iou": 0.2011746667013176
+  },
+  {
+    "gzip_len": 152,
+    "theory_bits": 716,
+    "dof": 101,
+    "residual_entropy": 3602,
+    "name": "test_normal_00436",
+    "iou": 0.1729675628952277
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1022,
+    "name": "test_normal_00438",
+    "iou": 0.332814584259671
+  },
+  {
+    "gzip_len": 177,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 797,
+    "name": "test_normal_00439",
+    "iou": 0.34234636040958166
+  },
+  {
+    "gzip_len": 124,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 562,
+    "name": "test_normal_00440",
+    "iou": 0.30339211480419886
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 622,
+    "name": "test_normal_00441",
+    "iou": 0.45879852441795127
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1070,
+    "dof": 147,
+    "residual_entropy": 877,
+    "name": "test_normal_00442",
+    "iou": 0.3036763644611229
+  },
+  {
+    "gzip_len": 133,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1555,
+    "name": "test_normal_00443",
+    "iou": 0.15745144898953572
+  },
+  {
+    "gzip_len": 154,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 954,
+    "name": "test_normal_00444",
+    "iou": 0.3452434956637758
+  },
+  {
+    "gzip_len": 231,
+    "theory_bits": 1438,
+    "dof": 205,
+    "residual_entropy": 1676,
+    "name": "test_normal_00445",
+    "iou": 0.28071954040916064
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 1218,
+    "dof": 167,
+    "residual_entropy": 904,
+    "name": "test_normal_00446",
+    "iou": 0.277936847199258
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 578,
+    "name": "test_normal_00447",
+    "iou": 0.3998843976720083
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 558,
+    "name": "test_normal_00448",
+    "iou": 0.3298873506237027
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 575,
+    "name": "test_normal_00449",
+    "iou": 0.4311372629631533
+  },
+  {
+    "gzip_len": 88,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 402,
+    "name": "test_normal_00450",
+    "iou": 0.42895597557092824
+  },
+  {
+    "gzip_len": 95,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 489,
+    "name": "test_normal_00451",
+    "iou": 0.3100843189406372
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 835,
+    "name": "test_normal_00452",
+    "iou": 0.30736750720176786
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 684,
+    "name": "test_normal_00453",
+    "iou": 0.355095710552593
+  },
+  {
+    "gzip_len": 97,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 534,
+    "name": "test_normal_00454",
+    "iou": 0.3012308976164398
+  },
+  {
+    "gzip_len": 181,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1275,
+    "name": "test_normal_00455",
+    "iou": 0.1130761732349255
+  },
+  {
+    "gzip_len": 170,
+    "theory_bits": 1358,
+    "dof": 185,
+    "residual_entropy": 902,
+    "name": "test_normal_00456",
+    "iou": 0.3124472946206193
+  },
+  {
+    "gzip_len": 215,
+    "theory_bits": 1266,
+    "dof": 179,
+    "residual_entropy": 1254,
+    "name": "test_normal_00457",
+    "iou": 0.30128953365571676
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 478,
+    "dof": 67,
+    "residual_entropy": 4025,
+    "name": "test_normal_00458",
+    "iou": 0.19227770899252533
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 2023,
+    "name": "test_normal_00459",
+    "iou": 0.2734356326784263
+  },
+  {
+    "gzip_len": 243,
+    "theory_bits": 1426,
+    "dof": 215,
+    "residual_entropy": 1672,
+    "name": "test_normal_00460",
+    "iou": 0.35980280420896393
+  },
+  {
+    "gzip_len": 120,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 898,
+    "name": "test_normal_00461",
+    "iou": 0.2025455567766504
+  },
+  {
+    "gzip_len": 335,
+    "theory_bits": 2154,
+    "dof": 323,
+    "residual_entropy": 2407,
+    "name": "test_normal_00462",
+    "iou": 0.26534909681347674
+  },
+  {
+    "gzip_len": 171,
+    "theory_bits": 1158,
+    "dof": 159,
+    "residual_entropy": 1281,
+    "name": "test_normal_00463",
+    "iou": 0.2728168383340797
+  },
+  {
+    "gzip_len": 212,
+    "theory_bits": 1464,
+    "dof": 203,
+    "residual_entropy": 1267,
+    "name": "test_normal_00464",
+    "iou": 0.23556376005973617
+  },
+  {
+    "gzip_len": 99,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 481,
+    "name": "test_normal_00465",
+    "iou": 0.2856019462806871
+  },
+  {
+    "gzip_len": 155,
+    "theory_bits": 1180,
+    "dof": 161,
+    "residual_entropy": 718,
+    "name": "test_normal_00466",
+    "iou": 0.4367936712948014
+  },
+  {
+    "gzip_len": 310,
+    "theory_bits": 2128,
+    "dof": 301,
+    "residual_entropy": 2195,
+    "name": "test_normal_00467",
+    "iou": 0.297843323085458
+  },
+  {
+    "gzip_len": 306,
+    "theory_bits": 2108,
+    "dof": 313,
+    "residual_entropy": 2158,
+    "name": "test_normal_00468",
+    "iou": 0.28762984948060205
+  },
+  {
+    "gzip_len": 120,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 685,
+    "name": "test_normal_00469",
+    "iou": 0.2944768248681654
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 1154,
+    "dof": 157,
+    "residual_entropy": 1521,
+    "name": "test_normal_00470",
+    "iou": 0.33359240775587007
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 468,
+    "name": "test_normal_00471",
+    "iou": 0.34977245649329086
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 472,
+    "name": "test_normal_00472",
+    "iou": 0.5007232606290949
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 712,
+    "name": "test_normal_00473",
+    "iou": 0.30151502434111127
+  },
+  {
+    "gzip_len": 204,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 1242,
+    "name": "test_normal_00474",
+    "iou": 0.1681952790316552
+  },
+  {
+    "gzip_len": 163,
+    "theory_bits": 1456,
+    "dof": 201,
+    "residual_entropy": 1798,
+    "name": "test_normal_00475",
+    "iou": 0.35905529150533094
+  },
+  {
+    "gzip_len": 124,
+    "theory_bits": 576,
+    "dof": 83,
+    "residual_entropy": 3099,
+    "name": "test_normal_00476",
+    "iou": 0.22090310900671936
+  },
+  {
+    "gzip_len": 204,
+    "theory_bits": 1252,
+    "dof": 175,
+    "residual_entropy": 1419,
+    "name": "test_normal_00477",
+    "iou": 0.2457089805715321
+  },
+  {
+    "gzip_len": 266,
+    "theory_bits": 1570,
+    "dof": 231,
+    "residual_entropy": 1973,
+    "name": "test_normal_00478",
+    "iou": 0.15262012740189268
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 721,
+    "name": "test_normal_00479",
+    "iou": 0.2328813790284118
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 849,
+    "name": "test_normal_00480",
+    "iou": 0.23717368193093671
+  },
+  {
+    "gzip_len": 88,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 572,
+    "name": "test_normal_00481",
+    "iou": 0.3116386994538612
+  },
+  {
+    "gzip_len": 64,
+    "theory_bits": 118,
+    "dof": 17,
+    "residual_entropy": 4291,
+    "name": "test_normal_00482",
+    "iou": 0.0
+  },
+  {
+    "gzip_len": 268,
+    "theory_bits": 1700,
+    "dof": 245,
+    "residual_entropy": 1813,
+    "name": "test_normal_00483",
+    "iou": 0.19258711981283094
+  },
+  {
+    "gzip_len": 304,
+    "theory_bits": 2010,
+    "dof": 291,
+    "residual_entropy": 2181,
+    "name": "test_normal_00484",
+    "iou": 0.3278580814717477
+  },
+  {
+    "gzip_len": 156,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 650,
+    "name": "test_normal_00486",
+    "iou": 0.3333476275220309
+  },
+  {
+    "gzip_len": 246,
+    "theory_bits": 1560,
+    "dof": 227,
+    "residual_entropy": 1815,
+    "name": "test_normal_00487",
+    "iou": 0.3084752804320731
+  },
+  {
+    "gzip_len": 164,
+    "theory_bits": 836,
+    "dof": 121,
+    "residual_entropy": 2512,
+    "name": "test_normal_00488",
+    "iou": 0.20144716207665006
+  },
+  {
+    "gzip_len": 160,
+    "theory_bits": 938,
+    "dof": 131,
+    "residual_entropy": 1382,
+    "name": "test_normal_00489",
+    "iou": 0.23182122240665956
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 845,
+    "name": "test_normal_00490",
+    "iou": 0.38979627507719794
+  },
+  {
+    "gzip_len": 140,
+    "theory_bits": 914,
+    "dof": 125,
+    "residual_entropy": 747,
+    "name": "test_normal_00491",
+    "iou": 0.3030689613671922
+  },
+  {
+    "gzip_len": 143,
+    "theory_bits": 1572,
+    "dof": 213,
+    "residual_entropy": 760,
+    "name": "test_normal_00492",
+    "iou": 0.36844342012782166
+  },
+  {
+    "gzip_len": 99,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 3375,
+    "name": "test_normal_00493",
+    "iou": 0.21904281389649705
+  },
+  {
+    "gzip_len": 218,
+    "theory_bits": 1414,
+    "dof": 199,
+    "residual_entropy": 1614,
+    "name": "test_normal_00494",
+    "iou": 0.21402621630909716
+  },
+  {
+    "gzip_len": 210,
+    "theory_bits": 1158,
+    "dof": 169,
+    "residual_entropy": 1659,
+    "name": "test_normal_00495",
+    "iou": 0.1931652197877911
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 665,
+    "name": "test_normal_00496",
+    "iou": 0.288023555104906
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 957,
+    "name": "test_normal_00497",
+    "iou": 0.26153583107140566
+  },
+  {
+    "gzip_len": 164,
+    "theory_bits": 964,
+    "dof": 135,
+    "residual_entropy": 4187,
+    "name": "test_normal_00498",
+    "iou": 0.14363780508522567
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 737,
+    "name": "test_normal_00499",
+    "iou": 0.10100323074307091
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 988,
+    "dof": 135,
+    "residual_entropy": 778,
+    "name": "test_normal_00500",
+    "iou": 0.2940998487140696
+  },
+  {
+    "gzip_len": 314,
+    "theory_bits": 2100,
+    "dof": 315,
+    "residual_entropy": 2399,
+    "name": "test_normal_00501",
+    "iou": 0.2369766334830391
+  },
+  {
+    "gzip_len": 156,
+    "theory_bits": 930,
+    "dof": 129,
+    "residual_entropy": 2401,
+    "name": "test_normal_00502",
+    "iou": 0.14643961328949306
+  },
+  {
+    "gzip_len": 142,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 1813,
+    "name": "test_normal_00503",
+    "iou": 0.1069685775527888
+  },
+  {
+    "gzip_len": 88,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 555,
+    "name": "test_normal_00504",
+    "iou": 0.3195536753641294
+  },
+  {
+    "gzip_len": 147,
+    "theory_bits": 996,
+    "dof": 137,
+    "residual_entropy": 900,
+    "name": "test_normal_00505",
+    "iou": 0.27000262904215233
+  },
+  {
+    "gzip_len": 138,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 658,
+    "name": "test_normal_00506",
+    "iou": 0.3387702846501729
+  },
+  {
+    "gzip_len": 349,
+    "theory_bits": 2066,
+    "dof": 305,
+    "residual_entropy": 2359,
+    "name": "test_normal_00507",
+    "iou": 0.2457751197359605
+  },
+  {
+    "gzip_len": 87,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 493,
+    "name": "test_normal_00508",
+    "iou": 0.2650761579110973
+  },
+  {
+    "gzip_len": 97,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 626,
+    "name": "test_normal_00509",
+    "iou": 0.4322825208350754
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 676,
+    "name": "test_normal_00510",
+    "iou": 0.41382616374416553
+  },
+  {
+    "gzip_len": 94,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 576,
+    "name": "test_normal_00511",
+    "iou": 0.3764528435808713
+  },
+  {
+    "gzip_len": 155,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 885,
+    "name": "test_normal_00512",
+    "iou": 0.3542071089095656
+  },
+  {
+    "gzip_len": 130,
+    "theory_bits": 642,
+    "dof": 91,
+    "residual_entropy": 2343,
+    "name": "test_normal_00513",
+    "iou": 0.2650748829395575
+  },
+  {
+    "gzip_len": 166,
+    "theory_bits": 946,
+    "dof": 133,
+    "residual_entropy": 1061,
+    "name": "test_normal_00514",
+    "iou": 0.26006305241231775
+  },
+  {
+    "gzip_len": 235,
+    "theory_bits": 1530,
+    "dof": 215,
+    "residual_entropy": 1479,
+    "name": "test_normal_00515",
+    "iou": 0.25851586946803756
+  },
+  {
+    "gzip_len": 237,
+    "theory_bits": 1578,
+    "dof": 223,
+    "residual_entropy": 1620,
+    "name": "test_normal_00516",
+    "iou": 0.3079777365491651
+  },
+  {
+    "gzip_len": 244,
+    "theory_bits": 1528,
+    "dof": 219,
+    "residual_entropy": 1766,
+    "name": "test_normal_00517",
+    "iou": 0.29006775031465065
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 988,
+    "dof": 135,
+    "residual_entropy": 1003,
+    "name": "test_normal_00518",
+    "iou": 0.21564712288981666
+  },
+  {
+    "gzip_len": 187,
+    "theory_bits": 1086,
+    "dof": 151,
+    "residual_entropy": 1265,
+    "name": "test_normal_00519",
+    "iou": 0.120848581570041
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 597,
+    "name": "test_normal_00520",
+    "iou": 0.33413178135000093
+  },
+  {
+    "gzip_len": 158,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 772,
+    "name": "test_normal_00521",
+    "iou": 0.3338033606956405
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 750,
+    "name": "test_normal_00522",
+    "iou": 0.2817835760218789
+  },
+  {
+    "gzip_len": 174,
+    "theory_bits": 1646,
+    "dof": 223,
+    "residual_entropy": 801,
+    "name": "test_normal_00523",
+    "iou": 0.33188498823219603
+  },
+  {
+    "gzip_len": 140,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 694,
+    "name": "test_normal_00524",
+    "iou": 0.3109406573466947
+  },
+  {
+    "gzip_len": 156,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1196,
+    "name": "test_normal_00525",
+    "iou": 0.2113283570524576
+  },
+  {
+    "gzip_len": 142,
+    "theory_bits": 818,
+    "dof": 113,
+    "residual_entropy": 3354,
+    "name": "test_normal_00526",
+    "iou": 0.20199300435340597
+  },
+  {
+    "gzip_len": 110,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 631,
+    "name": "test_normal_00527",
+    "iou": 0.30531216373498477
+  },
+  {
+    "gzip_len": 90,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 485,
+    "name": "test_normal_00528",
+    "iou": 0.39148408433236875
+  },
+  {
+    "gzip_len": 147,
+    "theory_bits": 1144,
+    "dof": 157,
+    "residual_entropy": 936,
+    "name": "test_normal_00529",
+    "iou": 0.26884603072983354
+  },
+  {
+    "gzip_len": 94,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 522,
+    "name": "test_normal_00530",
+    "iou": 0.21816845648721048
+  },
+  {
+    "gzip_len": 257,
+    "theory_bits": 1668,
+    "dof": 237,
+    "residual_entropy": 1794,
+    "name": "test_normal_00531",
+    "iou": 0.18592319581500416
+  },
+  {
+    "gzip_len": 177,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 948,
+    "name": "test_normal_00532",
+    "iou": 0.23885459083147248
+  },
+  {
+    "gzip_len": 154,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 809,
+    "name": "test_normal_00533",
+    "iou": 0.2149431403851081
+  },
+  {
+    "gzip_len": 96,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 573,
+    "name": "test_normal_00534",
+    "iou": 0.43357254455419325
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 701,
+    "name": "test_normal_00535",
+    "iou": 0.37510571718538566
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 831,
+    "name": "test_normal_00536",
+    "iou": 0.33216187663051683
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 626,
+    "dof": 87,
+    "residual_entropy": 613,
+    "name": "test_normal_00537",
+    "iou": 0.17056553112938413
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 2081,
+    "name": "test_normal_00538",
+    "iou": 0.03487057759692551
+  },
+  {
+    "gzip_len": 247,
+    "theory_bits": 1382,
+    "dof": 199,
+    "residual_entropy": 1634,
+    "name": "test_normal_00539",
+    "iou": 0.2594715141456837
+  },
+  {
+    "gzip_len": 130,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 841,
+    "name": "test_normal_00540",
+    "iou": 0.34941997972744676
+  },
+  {
+    "gzip_len": 140,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 759,
+    "name": "test_normal_00541",
+    "iou": 0.26048565121412803
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 903,
+    "name": "test_normal_00542",
+    "iou": 0.13453811206461383
+  },
+  {
+    "gzip_len": 138,
+    "theory_bits": 996,
+    "dof": 137,
+    "residual_entropy": 567,
+    "name": "test_normal_00543",
+    "iou": 0.3151732582869664
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 560,
+    "name": "test_normal_00544",
+    "iou": 0.279560054135453
+  },
+  {
+    "gzip_len": 111,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 658,
+    "name": "test_normal_00545",
+    "iou": 0.23794698836857353
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 674,
+    "name": "test_normal_00546",
+    "iou": 0.2815439749141407
+  },
+  {
+    "gzip_len": 150,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 660,
+    "name": "test_normal_00547",
+    "iou": 0.34914532848218577
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1238,
+    "name": "test_normal_00548",
+    "iou": 0.46654808354372274
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 639,
+    "name": "test_normal_00549",
+    "iou": 0.4231331994147261
+  },
+  {
+    "gzip_len": 340,
+    "theory_bits": 2324,
+    "dof": 347,
+    "residual_entropy": 2012,
+    "name": "test_normal_00550",
+    "iou": 0.426963264572917
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 603,
+    "name": "test_normal_00551",
+    "iou": 0.32588239290688586
+  },
+  {
+    "gzip_len": 175,
+    "theory_bits": 1078,
+    "dof": 149,
+    "residual_entropy": 1094,
+    "name": "test_normal_00552",
+    "iou": 0.34575260804769004
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 1039,
+    "name": "test_normal_00553",
+    "iou": 0.26148675897298024
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 599,
+    "name": "test_normal_00554",
+    "iou": 0.45818582786837675
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 5003,
+    "name": "test_normal_00555",
+    "iou": 0.18249044306573917
+  },
+  {
+    "gzip_len": 296,
+    "theory_bits": 2540,
+    "dof": 353,
+    "residual_entropy": 1662,
+    "name": "test_normal_00556",
+    "iou": 0.3627730497974233
+  },
+  {
+    "gzip_len": 173,
+    "theory_bits": 938,
+    "dof": 131,
+    "residual_entropy": 1111,
+    "name": "test_normal_00557",
+    "iou": 0.39156435071500795
+  },
+  {
+    "gzip_len": 131,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1089,
+    "name": "test_normal_00558",
+    "iou": 0.12517058922115545
+  },
+  {
+    "gzip_len": 94,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 476,
+    "name": "test_normal_00559",
+    "iou": 0.3134280031453814
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 440,
+    "dof": 61,
+    "residual_entropy": 3441,
+    "name": "test_normal_00560",
+    "iou": 0.2587653258765326
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 760,
+    "name": "test_normal_00561",
+    "iou": 0.2872007722007722
+  },
+  {
+    "gzip_len": 160,
+    "theory_bits": 1004,
+    "dof": 139,
+    "residual_entropy": 4796,
+    "name": "test_normal_00562",
+    "iou": 0.21781729340352116
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 996,
+    "dof": 137,
+    "residual_entropy": 936,
+    "name": "test_normal_00563",
+    "iou": 0.2756050785327604
+  },
+  {
+    "gzip_len": 117,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 810,
+    "name": "test_normal_00564",
+    "iou": 0.4070578140083664
+  },
+  {
+    "gzip_len": 89,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 444,
+    "name": "test_normal_00565",
+    "iou": 0.4199491550770151
+  },
+  {
+    "gzip_len": 301,
+    "theory_bits": 1940,
+    "dof": 285,
+    "residual_entropy": 1983,
+    "name": "test_normal_00566",
+    "iou": 0.2670927398960872
+  },
+  {
+    "gzip_len": 322,
+    "theory_bits": 1964,
+    "dof": 305,
+    "residual_entropy": 2370,
+    "name": "test_normal_00567",
+    "iou": 0.3163241137924682
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1040,
+    "name": "test_normal_00568",
+    "iou": 0.18609296550234844
+  },
+  {
+    "gzip_len": 172,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 779,
+    "name": "test_normal_00569",
+    "iou": 0.24935315425506893
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 2946,
+    "name": "test_normal_00570",
+    "iou": 0.20945045178492075
+  },
+  {
+    "gzip_len": 144,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 689,
+    "name": "test_normal_00571",
+    "iou": 0.32144221347549534
+  },
+  {
+    "gzip_len": 97,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 555,
+    "name": "test_normal_00572",
+    "iou": 0.2867459034838287
+  },
+  {
+    "gzip_len": 95,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 490,
+    "name": "test_normal_00573",
+    "iou": 0.5668071818891491
+  },
+  {
+    "gzip_len": 144,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 886,
+    "name": "test_normal_00574",
+    "iou": 0.33372242795041057
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 642,
+    "name": "test_normal_00575",
+    "iou": 0.3192108829878018
+  },
+  {
+    "gzip_len": 180,
+    "theory_bits": 986,
+    "dof": 143,
+    "residual_entropy": 1365,
+    "name": "test_normal_00576",
+    "iou": 0.20976854383087298
+  },
+  {
+    "gzip_len": 154,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 1113,
+    "name": "test_normal_00577",
+    "iou": 0.1471651090342679
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1210,
+    "dof": 165,
+    "residual_entropy": 770,
+    "name": "test_normal_00578",
+    "iou": 0.2793698194835276
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 761,
+    "name": "test_normal_00579",
+    "iou": 0.3267954247140446
+  },
+  {
+    "gzip_len": 110,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 865,
+    "name": "test_normal_00580",
+    "iou": 0.13753183111852946
+  },
+  {
+    "gzip_len": 200,
+    "theory_bits": 1350,
+    "dof": 183,
+    "residual_entropy": 1108,
+    "name": "test_normal_00581",
+    "iou": 0.3870501040661963
+  },
+  {
+    "gzip_len": 133,
+    "theory_bits": 736,
+    "dof": 101,
+    "residual_entropy": 854,
+    "name": "test_normal_00582",
+    "iou": 0.2713967546929685
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 700,
+    "dof": 97,
+    "residual_entropy": 750,
+    "name": "test_normal_00583",
+    "iou": 0.2523080660835763
+  },
+  {
+    "gzip_len": 168,
+    "theory_bits": 884,
+    "dof": 121,
+    "residual_entropy": 1643,
+    "name": "test_normal_00584",
+    "iou": 0.28772317143405646
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 3166,
+    "name": "test_normal_00585",
+    "iou": 0.21981656893700197
+  },
+  {
+    "gzip_len": 126,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 731,
+    "name": "test_normal_00586",
+    "iou": 0.3224410238770889
+  },
+  {
+    "gzip_len": 120,
+    "theory_bits": 840,
+    "dof": 115,
+    "residual_entropy": 792,
+    "name": "test_normal_00587",
+    "iou": 0.12091626774166457
+  },
+  {
+    "gzip_len": 268,
+    "theory_bits": 1520,
+    "dof": 221,
+    "residual_entropy": 1902,
+    "name": "test_normal_00588",
+    "iou": 0.2682534577034416
+  },
+  {
+    "gzip_len": 127,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 759,
+    "name": "test_normal_00589",
+    "iou": 0.2473609212783901
+  },
+  {
+    "gzip_len": 111,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 3601,
+    "name": "test_normal_00590",
+    "iou": 0.16632004099225367
+  },
+  {
+    "gzip_len": 159,
+    "theory_bits": 1250,
+    "dof": 175,
+    "residual_entropy": 857,
+    "name": "test_normal_00591",
+    "iou": 0.3325028503863857
+  },
+  {
+    "gzip_len": 159,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1163,
+    "name": "test_normal_00592",
+    "iou": 0.18066292707802142
+  },
+  {
+    "gzip_len": 181,
+    "theory_bits": 1162,
+    "dof": 161,
+    "residual_entropy": 1694,
+    "name": "test_normal_00593",
+    "iou": 0.42404886756666293
+  },
+  {
+    "gzip_len": 155,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 797,
+    "name": "test_normal_00594",
+    "iou": 0.33869862441291015
+  },
+  {
+    "gzip_len": 140,
+    "theory_bits": 1572,
+    "dof": 213,
+    "residual_entropy": 854,
+    "name": "test_normal_00595",
+    "iou": 0.30557131152706873
+  },
+  {
+    "gzip_len": 90,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1876,
+    "name": "test_normal_00596",
+    "iou": 0.20026315082838805
+  },
+  {
+    "gzip_len": 166,
+    "theory_bits": 888,
+    "dof": 127,
+    "residual_entropy": 1389,
+    "name": "test_normal_00597",
+    "iou": 0.3633885599897781
+  },
+  {
+    "gzip_len": 133,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 1095,
+    "name": "test_normal_00598",
+    "iou": 0.18485915492957747
+  },
+  {
+    "gzip_len": 229,
+    "theory_bits": 1446,
+    "dof": 207,
+    "residual_entropy": 1564,
+    "name": "test_normal_00599",
+    "iou": 0.29029626449119794
+  },
+  {
+    "gzip_len": 170,
+    "theory_bits": 868,
+    "dof": 123,
+    "residual_entropy": 2340,
+    "name": "test_normal_00600",
+    "iou": 0.2022065869083144
+  },
+  {
+    "gzip_len": 165,
+    "theory_bits": 930,
+    "dof": 129,
+    "residual_entropy": 926,
+    "name": "test_normal_00601",
+    "iou": 0.1655228798652231
+  },
+  {
+    "gzip_len": 130,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 731,
+    "name": "test_normal_00602",
+    "iou": 0.310437055498146
+  },
+  {
+    "gzip_len": 246,
+    "theory_bits": 1702,
+    "dof": 237,
+    "residual_entropy": 1771,
+    "name": "test_normal_00603",
+    "iou": 0.3539625647152529
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 763,
+    "name": "test_normal_00604",
+    "iou": 0.16892416362648452
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 710,
+    "name": "test_normal_00605",
+    "iou": 0.3772633381096823
+  },
+  {
+    "gzip_len": 133,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 968,
+    "name": "test_normal_00606",
+    "iou": 0.3159800371856346
+  },
+  {
+    "gzip_len": 143,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 777,
+    "name": "test_normal_00607",
+    "iou": 0.28676152019825657
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1048,
+    "name": "test_normal_00608",
+    "iou": 0.2474201001155179
+  },
+  {
+    "gzip_len": 127,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 522,
+    "name": "test_normal_00609",
+    "iou": 0.4866555344861744
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 879,
+    "name": "test_normal_00610",
+    "iou": 0.30988143875670915
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 885,
+    "name": "test_normal_00611",
+    "iou": 0.26945904313156943
+  },
+  {
+    "gzip_len": 171,
+    "theory_bits": 1350,
+    "dof": 183,
+    "residual_entropy": 3604,
+    "name": "test_normal_00612",
+    "iou": 0.2846867799384112
+  },
+  {
+    "gzip_len": 171,
+    "theory_bits": 1026,
+    "dof": 143,
+    "residual_entropy": 1074,
+    "name": "test_normal_00613",
+    "iou": 0.2875797942110939
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 689,
+    "name": "test_normal_00614",
+    "iou": 0.32106431978943906
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 758,
+    "name": "test_normal_00615",
+    "iou": 0.30104073973768714
+  },
+  {
+    "gzip_len": 166,
+    "theory_bits": 912,
+    "dof": 133,
+    "residual_entropy": 1008,
+    "name": "test_normal_00616",
+    "iou": 0.2523180975237264
+  },
+  {
+    "gzip_len": 292,
+    "theory_bits": 2078,
+    "dof": 297,
+    "residual_entropy": 2118,
+    "name": "test_normal_00618",
+    "iou": 0.31084125625197134
+  },
+  {
+    "gzip_len": 179,
+    "theory_bits": 1144,
+    "dof": 157,
+    "residual_entropy": 1307,
+    "name": "test_normal_00619",
+    "iou": 0.3180139163302122
+  },
+  {
+    "gzip_len": 127,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 907,
+    "name": "test_normal_00620",
+    "iou": 0.22981839272120927
+  },
+  {
+    "gzip_len": 187,
+    "theory_bits": 1062,
+    "dof": 145,
+    "residual_entropy": 987,
+    "name": "test_normal_00621",
+    "iou": 0.27244179750947484
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1887,
+    "name": "test_normal_00622",
+    "iou": 0.17705692697693878
+  },
+  {
+    "gzip_len": 128,
+    "theory_bits": 1084,
+    "dof": 149,
+    "residual_entropy": 773,
+    "name": "test_normal_00623",
+    "iou": 0.1202887909936368
+  },
+  {
+    "gzip_len": 87,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 520,
+    "name": "test_normal_00624",
+    "iou": 0.26453759148369926
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 3318,
+    "name": "test_normal_00625",
+    "iou": 0.21408381740891588
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 488,
+    "name": "test_normal_00626",
+    "iou": 0.2476348892816301
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 948,
+    "name": "test_normal_00627",
+    "iou": 0.300421432871764
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 690,
+    "name": "test_normal_00628",
+    "iou": 0.3184778063205687
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 712,
+    "name": "test_normal_00629",
+    "iou": 0.3027652048229432
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 463,
+    "name": "test_normal_00630",
+    "iou": 0.3167820805447019
+  },
+  {
+    "gzip_len": 216,
+    "theory_bits": 1232,
+    "dof": 169,
+    "residual_entropy": 2077,
+    "name": "test_normal_00631",
+    "iou": 0.32152219503670043
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 562,
+    "name": "test_normal_00632",
+    "iou": 0.45234004893539487
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 996,
+    "name": "test_normal_00633",
+    "iou": 0.3066669638677752
+  },
+  {
+    "gzip_len": 209,
+    "theory_bits": 1308,
+    "dof": 181,
+    "residual_entropy": 1702,
+    "name": "test_normal_00634",
+    "iou": 0.31586437461880773
+  },
+  {
+    "gzip_len": 172,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 811,
+    "name": "test_normal_00635",
+    "iou": 0.317807640892141
+  },
+  {
+    "gzip_len": 162,
+    "theory_bits": 1350,
+    "dof": 183,
+    "residual_entropy": 912,
+    "name": "test_normal_00636",
+    "iou": 0.2947271346425084
+  },
+  {
+    "gzip_len": 283,
+    "theory_bits": 1606,
+    "dof": 239,
+    "residual_entropy": 2081,
+    "name": "test_normal_00637",
+    "iou": 0.2939031280497201
+  },
+  {
+    "gzip_len": 108,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 711,
+    "name": "test_normal_00638",
+    "iou": 0.22319694949353172
+  },
+  {
+    "gzip_len": 253,
+    "theory_bits": 1806,
+    "dof": 249,
+    "residual_entropy": 1737,
+    "name": "test_normal_00639",
+    "iou": 0.3913681621643064
+  },
+  {
+    "gzip_len": 248,
+    "theory_bits": 1740,
+    "dof": 255,
+    "residual_entropy": 1192,
+    "name": "test_normal_00640",
+    "iou": 0.25123732327288345
+  },
+  {
+    "gzip_len": 111,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 683,
+    "name": "test_normal_00641",
+    "iou": 0.29381370924714273
+  },
+  {
+    "gzip_len": 153,
+    "theory_bits": 1218,
+    "dof": 167,
+    "residual_entropy": 863,
+    "name": "test_normal_00642",
+    "iou": 0.33618291469531136
+  },
+  {
+    "gzip_len": 287,
+    "theory_bits": 1762,
+    "dof": 251,
+    "residual_entropy": 1867,
+    "name": "test_normal_00643",
+    "iou": 0.24862833694499517
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 606,
+    "name": "test_normal_00644",
+    "iou": 0.4969918224299065
+  },
+  {
+    "gzip_len": 143,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 929,
+    "name": "test_normal_00645",
+    "iou": 0.251484221369042
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 547,
+    "name": "test_normal_00646",
+    "iou": 0.3092388521138782
+  },
+  {
+    "gzip_len": 138,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1751,
+    "name": "test_normal_00647",
+    "iou": 0.31828104188249223
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 703,
+    "name": "test_normal_00648",
+    "iou": 0.31936861866176275
+  },
+  {
+    "gzip_len": 142,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 1002,
+    "name": "test_normal_00649",
+    "iou": 0.32193768134224804
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 1350,
+    "dof": 183,
+    "residual_entropy": 786,
+    "name": "test_normal_00650",
+    "iou": 0.39282332708546697
+  },
+  {
+    "gzip_len": 96,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 470,
+    "name": "test_normal_00651",
+    "iou": 0.4319789824159817
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 804,
+    "name": "test_normal_00652",
+    "iou": 0.28205959949829157
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 3162,
+    "name": "test_normal_00653",
+    "iou": 0.16615680447513329
+  },
+  {
+    "gzip_len": 214,
+    "theory_bits": 1192,
+    "dof": 169,
+    "residual_entropy": 1603,
+    "name": "test_normal_00654",
+    "iou": 0.264451305932375
+  },
+  {
+    "gzip_len": 98,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 612,
+    "name": "test_normal_00655",
+    "iou": 0.44601489808726025
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 526,
+    "name": "test_normal_00656",
+    "iou": 0.3044204322200393
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 592,
+    "name": "test_normal_00657",
+    "iou": 0.29678826328310864
+  },
+  {
+    "gzip_len": 257,
+    "theory_bits": 1666,
+    "dof": 245,
+    "residual_entropy": 2019,
+    "name": "test_normal_00658",
+    "iou": 0.3007054032434005
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 1106,
+    "dof": 151,
+    "residual_entropy": 874,
+    "name": "test_normal_00659",
+    "iou": 0.30505477344234433
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 813,
+    "name": "test_normal_00660",
+    "iou": 0.26595968683601
+  },
+  {
+    "gzip_len": 139,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 661,
+    "name": "test_normal_00661",
+    "iou": 0.3112203914500108
+  },
+  {
+    "gzip_len": 86,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 449,
+    "name": "test_normal_00662",
+    "iou": 0.493812375249501
+  },
+  {
+    "gzip_len": 306,
+    "theory_bits": 1884,
+    "dof": 273,
+    "residual_entropy": 2143,
+    "name": "test_normal_00663",
+    "iou": 0.3105309127206937
+  },
+  {
+    "gzip_len": 142,
+    "theory_bits": 864,
+    "dof": 121,
+    "residual_entropy": 1744,
+    "name": "test_normal_00664",
+    "iou": 0.13663570197280214
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 1136,
+    "dof": 155,
+    "residual_entropy": 784,
+    "name": "test_normal_00665",
+    "iou": 0.382788737290345
+  },
+  {
+    "gzip_len": 254,
+    "theory_bits": 1686,
+    "dof": 235,
+    "residual_entropy": 1674,
+    "name": "test_normal_00666",
+    "iou": 0.312913455278577
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 541,
+    "name": "test_normal_00667",
+    "iou": 0.3371455520839474
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 716,
+    "dof": 101,
+    "residual_entropy": 4674,
+    "name": "test_normal_00668",
+    "iou": 0.18002261324288035
+  },
+  {
+    "gzip_len": 109,
+    "theory_bits": 626,
+    "dof": 87,
+    "residual_entropy": 684,
+    "name": "test_normal_00669",
+    "iou": 0.20758696582502903
+  },
+  {
+    "gzip_len": 132,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 692,
+    "name": "test_normal_00670",
+    "iou": 0.28686951458823023
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 974,
+    "dof": 135,
+    "residual_entropy": 985,
+    "name": "test_normal_00671",
+    "iou": 0.2692307692307692
+  },
+  {
+    "gzip_len": 95,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 558,
+    "name": "test_normal_00672",
+    "iou": 0.2980411038747117
+  },
+  {
+    "gzip_len": 117,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 744,
+    "name": "test_normal_00673",
+    "iou": 0.3022197034098423
+  },
+  {
+    "gzip_len": 249,
+    "theory_bits": 1494,
+    "dof": 219,
+    "residual_entropy": 1728,
+    "name": "test_normal_00674",
+    "iou": 0.2747324269597917
+  },
+  {
+    "gzip_len": 120,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 723,
+    "name": "test_normal_00675",
+    "iou": 0.30682809213563844
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 840,
+    "name": "test_normal_00676",
+    "iou": 0.2758058293290309
+  },
+  {
+    "gzip_len": 107,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 681,
+    "name": "test_normal_00677",
+    "iou": 0.29492278895648105
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 1997,
+    "name": "test_normal_00678",
+    "iou": 0.2279788133707215
+  },
+  {
+    "gzip_len": 232,
+    "theory_bits": 1362,
+    "dof": 203,
+    "residual_entropy": 1668,
+    "name": "test_normal_00679",
+    "iou": 0.3306595848463498
+  },
+  {
+    "gzip_len": 277,
+    "theory_bits": 1790,
+    "dof": 259,
+    "residual_entropy": 1982,
+    "name": "test_normal_00680",
+    "iou": 0.46923568235043644
+  },
+  {
+    "gzip_len": 176,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1097,
+    "name": "test_normal_00681",
+    "iou": 0.23004493901134174
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 3446,
+    "name": "test_normal_00682",
+    "iou": 0.3350078567687253
+  },
+  {
+    "gzip_len": 239,
+    "theory_bits": 1686,
+    "dof": 243,
+    "residual_entropy": 1730,
+    "name": "test_normal_00683",
+    "iou": 0.25538152094834593
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 774,
+    "dof": 107,
+    "residual_entropy": 887,
+    "name": "test_normal_00684",
+    "iou": 0.2876125793592204
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 903,
+    "name": "test_normal_00685",
+    "iou": 0.341437568124016
+  },
+  {
+    "gzip_len": 263,
+    "theory_bits": 1692,
+    "dof": 243,
+    "residual_entropy": 1966,
+    "name": "test_normal_00686",
+    "iou": 0.26010976645922795
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 722,
+    "name": "test_normal_00687",
+    "iou": 0.31183436994121155
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1301,
+    "name": "test_normal_00688",
+    "iou": 0.4053330928330928
+  },
+  {
+    "gzip_len": 294,
+    "theory_bits": 1904,
+    "dof": 279,
+    "residual_entropy": 2116,
+    "name": "test_normal_00689",
+    "iou": 0.29516395672463225
+  },
+  {
+    "gzip_len": 102,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 642,
+    "name": "test_normal_00690",
+    "iou": 0.42147319872362105
+  },
+  {
+    "gzip_len": 87,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 489,
+    "name": "test_normal_00691",
+    "iou": 0.16117118211638926
+  },
+  {
+    "gzip_len": 215,
+    "theory_bits": 1314,
+    "dof": 187,
+    "residual_entropy": 1488,
+    "name": "test_normal_00692",
+    "iou": 0.17562496024425928
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 704,
+    "name": "test_normal_00693",
+    "iou": 0.3821774211573277
+  },
+  {
+    "gzip_len": 209,
+    "theory_bits": 1380,
+    "dof": 189,
+    "residual_entropy": 1767,
+    "name": "test_normal_00694",
+    "iou": 0.3416203271502212
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 725,
+    "name": "test_normal_00695",
+    "iou": 0.32962824083994
+  },
+  {
+    "gzip_len": 263,
+    "theory_bits": 1780,
+    "dof": 251,
+    "residual_entropy": 1657,
+    "name": "test_normal_00696",
+    "iou": 0.35945570329191645
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 1474,
+    "name": "test_normal_00697",
+    "iou": 0.16611494138437413
+  },
+  {
+    "gzip_len": 128,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 808,
+    "name": "test_normal_00698",
+    "iou": 0.2874694230380166
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 550,
+    "name": "test_normal_00699",
+    "iou": 0.2823172835247154
+  },
+  {
+    "gzip_len": 100,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 699,
+    "name": "test_normal_00700",
+    "iou": 0.2972404859091242
+  },
+  {
+    "gzip_len": 143,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 841,
+    "name": "test_normal_00701",
+    "iou": 0.318262092422409
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 3470,
+    "name": "test_normal_00702",
+    "iou": 0.19083171569359414
+  },
+  {
+    "gzip_len": 102,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 585,
+    "name": "test_normal_00703",
+    "iou": 0.15401528412244375
+  },
+  {
+    "gzip_len": 90,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 404,
+    "name": "test_normal_00704",
+    "iou": 0.4137283109714923
+  },
+  {
+    "gzip_len": 86,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1895,
+    "name": "test_normal_00705",
+    "iou": 0.2744755244755245
+  },
+  {
+    "gzip_len": 109,
+    "theory_bits": 440,
+    "dof": 61,
+    "residual_entropy": 3953,
+    "name": "test_normal_00706",
+    "iou": 0.025518856496810145
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 765,
+    "name": "test_normal_00707",
+    "iou": 0.293463971736094
+  },
+  {
+    "gzip_len": 144,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 687,
+    "name": "test_normal_00708",
+    "iou": 0.30004272789760167
+  },
+  {
+    "gzip_len": 156,
+    "theory_bits": 918,
+    "dof": 133,
+    "residual_entropy": 2528,
+    "name": "test_normal_00709",
+    "iou": 0.2658155487804878
+  },
+  {
+    "gzip_len": 275,
+    "theory_bits": 1802,
+    "dof": 265,
+    "residual_entropy": 1728,
+    "name": "test_normal_00710",
+    "iou": 0.27350389420196597
+  },
+  {
+    "gzip_len": 233,
+    "theory_bits": 1454,
+    "dof": 209,
+    "residual_entropy": 1723,
+    "name": "test_normal_00711",
+    "iou": 0.289514129895885
+  },
+  {
+    "gzip_len": 255,
+    "theory_bits": 1584,
+    "dof": 233,
+    "residual_entropy": 1783,
+    "name": "test_normal_00712",
+    "iou": 0.23017845041789023
+  },
+  {
+    "gzip_len": 211,
+    "theory_bits": 1324,
+    "dof": 185,
+    "residual_entropy": 1492,
+    "name": "test_normal_00713",
+    "iou": 0.30373516552154906
+  },
+  {
+    "gzip_len": 243,
+    "theory_bits": 1560,
+    "dof": 227,
+    "residual_entropy": 1806,
+    "name": "test_normal_00714",
+    "iou": 0.18231697000459238
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 592,
+    "name": "test_normal_00715",
+    "iou": 0.24384920634920634
+  },
+  {
+    "gzip_len": 110,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 651,
+    "name": "test_normal_00716",
+    "iou": 0.32614720026081995
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 519,
+    "name": "test_normal_00717",
+    "iou": 0.5364071658548667
+  },
+  {
+    "gzip_len": 171,
+    "theory_bits": 978,
+    "dof": 141,
+    "residual_entropy": 1830,
+    "name": "test_normal_00718",
+    "iou": 0.29870726802642916
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 568,
+    "name": "test_normal_00719",
+    "iou": 0.3135934101888027
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 772,
+    "name": "test_normal_00720",
+    "iou": 0.22653178526267387
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 881,
+    "name": "test_normal_00721",
+    "iou": 0.31633875768234704
+  },
+  {
+    "gzip_len": 86,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 3611,
+    "name": "test_normal_00722",
+    "iou": 0.2451383399209486
+  },
+  {
+    "gzip_len": 99,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 695,
+    "name": "test_normal_00723",
+    "iou": 0.2765943088516477
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 782,
+    "dof": 109,
+    "residual_entropy": 882,
+    "name": "test_normal_00724",
+    "iou": 0.25169590643274853
+  },
+  {
+    "gzip_len": 250,
+    "theory_bits": 1662,
+    "dof": 235,
+    "residual_entropy": 1720,
+    "name": "test_normal_00725",
+    "iou": 0.23622782446311857
+  },
+  {
+    "gzip_len": 196,
+    "theory_bits": 1108,
+    "dof": 155,
+    "residual_entropy": 1033,
+    "name": "test_normal_00726",
+    "iou": 0.21476840309670647
+  },
+  {
+    "gzip_len": 268,
+    "theory_bits": 1684,
+    "dof": 241,
+    "residual_entropy": 2102,
+    "name": "test_normal_00727",
+    "iou": 0.25260673341287543
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 656,
+    "name": "test_normal_00728",
+    "iou": 0.3187559354226021
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 766,
+    "name": "test_normal_00729",
+    "iou": 0.3211112212202292
+  },
+  {
+    "gzip_len": 268,
+    "theory_bits": 1684,
+    "dof": 241,
+    "residual_entropy": 2087,
+    "name": "test_normal_00730",
+    "iou": 0.16696120689655172
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 1424,
+    "dof": 193,
+    "residual_entropy": 745,
+    "name": "test_normal_00731",
+    "iou": 0.3437878964067977
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 966,
+    "dof": 133,
+    "residual_entropy": 1968,
+    "name": "test_normal_00732",
+    "iou": 0.12786730247471842
+  },
+  {
+    "gzip_len": 173,
+    "theory_bits": 1004,
+    "dof": 139,
+    "residual_entropy": 1059,
+    "name": "test_normal_00733",
+    "iou": 0.2404360465116279
+  },
+  {
+    "gzip_len": 246,
+    "theory_bits": 1456,
+    "dof": 203,
+    "residual_entropy": 1476,
+    "name": "test_normal_00734",
+    "iou": 0.3591001948951558
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 626,
+    "dof": 87,
+    "residual_entropy": 809,
+    "name": "test_normal_00735",
+    "iou": 0.16399292616686667
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 552,
+    "dof": 77,
+    "residual_entropy": 653,
+    "name": "test_normal_00736",
+    "iou": 0.3887535878924937
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 789,
+    "name": "test_normal_00737",
+    "iou": 0.3038628888934284
+  },
+  {
+    "gzip_len": 142,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 777,
+    "name": "test_normal_00738",
+    "iou": 0.37722931768496143
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 3066,
+    "name": "test_normal_00739",
+    "iou": 0.27088430618664805
+  },
+  {
+    "gzip_len": 200,
+    "theory_bits": 1088,
+    "dof": 151,
+    "residual_entropy": 1511,
+    "name": "test_normal_00740",
+    "iou": 0.2292684243192919
+  },
+  {
+    "gzip_len": 156,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 1110,
+    "name": "test_normal_00741",
+    "iou": 0.0905027209121534
+  },
+  {
+    "gzip_len": 175,
+    "theory_bits": 1258,
+    "dof": 173,
+    "residual_entropy": 1226,
+    "name": "test_normal_00742",
+    "iou": 0.33012064586357037
+  },
+  {
+    "gzip_len": 92,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 615,
+    "name": "test_normal_00743",
+    "iou": 0.2423384735506539
+  },
+  {
+    "gzip_len": 179,
+    "theory_bits": 1140,
+    "dof": 157,
+    "residual_entropy": 1220,
+    "name": "test_normal_00744",
+    "iou": 0.3753982455374678
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 659,
+    "name": "test_normal_00745",
+    "iou": 0.3311125381281105
+  },
+  {
+    "gzip_len": 106,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 425,
+    "name": "test_normal_00746",
+    "iou": 0.43769641534019776
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 706,
+    "name": "test_normal_00747",
+    "iou": 0.28253408774696226
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 851,
+    "name": "test_normal_00748",
+    "iou": 0.40423613079440335
+  },
+  {
+    "gzip_len": 178,
+    "theory_bits": 1084,
+    "dof": 149,
+    "residual_entropy": 1818,
+    "name": "test_normal_00749",
+    "iou": 0.2769052462273523
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 680,
+    "name": "test_normal_00750",
+    "iou": 0.3586396640532881
+  },
+  {
+    "gzip_len": 255,
+    "theory_bits": 1494,
+    "dof": 219,
+    "residual_entropy": 1859,
+    "name": "test_normal_00751",
+    "iou": 0.20541743784703118
+  },
+  {
+    "gzip_len": 212,
+    "theory_bits": 1314,
+    "dof": 191,
+    "residual_entropy": 1666,
+    "name": "test_normal_00752",
+    "iou": 0.26531264992803455
+  },
+  {
+    "gzip_len": 98,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 2053,
+    "name": "test_normal_00753",
+    "iou": 0.3702245091557191
+  },
+  {
+    "gzip_len": 359,
+    "theory_bits": 2272,
+    "dof": 337,
+    "residual_entropy": 2796,
+    "name": "test_normal_00754",
+    "iou": 0.26297469873733736
+  },
+  {
+    "gzip_len": 261,
+    "theory_bits": 1606,
+    "dof": 247,
+    "residual_entropy": 2100,
+    "name": "test_normal_00755",
+    "iou": 0.307217181813522
+  },
+  {
+    "gzip_len": 268,
+    "theory_bits": 1766,
+    "dof": 255,
+    "residual_entropy": 2065,
+    "name": "test_normal_00756",
+    "iou": 0.18208060149029962
+  },
+  {
+    "gzip_len": 170,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 828,
+    "name": "test_normal_00757",
+    "iou": 0.3144685283468082
+  },
+  {
+    "gzip_len": 182,
+    "theory_bits": 1232,
+    "dof": 169,
+    "residual_entropy": 1674,
+    "name": "test_normal_00758",
+    "iou": 0.32130405161704
+  },
+  {
+    "gzip_len": 159,
+    "theory_bits": 1028,
+    "dof": 145,
+    "residual_entropy": 1070,
+    "name": "test_normal_00759",
+    "iou": 0.40083753892408464
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 1702,
+    "name": "test_normal_00760",
+    "iou": 0.3880803752816459
+  },
+  {
+    "gzip_len": 222,
+    "theory_bits": 1464,
+    "dof": 203,
+    "residual_entropy": 1187,
+    "name": "test_normal_00761",
+    "iou": 0.27733254763307796
+  },
+  {
+    "gzip_len": 170,
+    "theory_bits": 902,
+    "dof": 131,
+    "residual_entropy": 3446,
+    "name": "test_normal_00762",
+    "iou": 0.16804407713498623
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 710,
+    "name": "test_normal_00763",
+    "iou": 0.3001569290197972
+  },
+  {
+    "gzip_len": 108,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 587,
+    "name": "test_normal_00764",
+    "iou": 0.2477693523753383
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 489,
+    "name": "test_normal_00765",
+    "iou": 0.4109857389123962
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 494,
+    "name": "test_normal_00766",
+    "iou": 0.3841700561113915
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 867,
+    "name": "test_normal_00767",
+    "iou": 0.3479587828241622
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1176,
+    "name": "test_normal_00768",
+    "iou": 0.1740166285797637
+  },
+  {
+    "gzip_len": 192,
+    "theory_bits": 948,
+    "dof": 133,
+    "residual_entropy": 1897,
+    "name": "test_normal_00769",
+    "iou": 0.25751896085781534
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 1184,
+    "name": "test_normal_00770",
+    "iou": 0.20217005556040377
+  },
+  {
+    "gzip_len": 311,
+    "theory_bits": 2076,
+    "dof": 293,
+    "residual_entropy": 2194,
+    "name": "test_normal_00771",
+    "iou": 0.3215824100465037
+  },
+  {
+    "gzip_len": 168,
+    "theory_bits": 966,
+    "dof": 135,
+    "residual_entropy": 1804,
+    "name": "test_normal_00772",
+    "iou": 0.1397783852386996
+  },
+  {
+    "gzip_len": 366,
+    "theory_bits": 2332,
+    "dof": 345,
+    "residual_entropy": 2255,
+    "name": "test_normal_00773",
+    "iou": 0.16788059197331476
+  },
+  {
+    "gzip_len": 96,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 3404,
+    "name": "test_normal_00774",
+    "iou": 0.1889889842051184
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 530,
+    "name": "test_normal_00775",
+    "iou": 0.2862973338485317
+  },
+  {
+    "gzip_len": 189,
+    "theory_bits": 1168,
+    "dof": 163,
+    "residual_entropy": 1071,
+    "name": "test_normal_00776",
+    "iou": 0.3241706942003515
+  },
+  {
+    "gzip_len": 170,
+    "theory_bits": 1136,
+    "dof": 155,
+    "residual_entropy": 1208,
+    "name": "test_normal_00777",
+    "iou": 0.2877905732265936
+  },
+  {
+    "gzip_len": 241,
+    "theory_bits": 1438,
+    "dof": 205,
+    "residual_entropy": 1511,
+    "name": "test_normal_00778",
+    "iou": 0.27118127514324025
+  },
+  {
+    "gzip_len": 139,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 565,
+    "name": "test_normal_00779",
+    "iou": 0.42208457415128053
+  },
+  {
+    "gzip_len": 286,
+    "theory_bits": 1878,
+    "dof": 281,
+    "residual_entropy": 2346,
+    "name": "test_normal_00780",
+    "iou": 0.3075113162730247
+  },
+  {
+    "gzip_len": 182,
+    "theory_bits": 1244,
+    "dof": 173,
+    "residual_entropy": 1202,
+    "name": "test_normal_00781",
+    "iou": 0.2514577560894917
+  },
+  {
+    "gzip_len": 217,
+    "theory_bits": 1266,
+    "dof": 179,
+    "residual_entropy": 1464,
+    "name": "test_normal_00782",
+    "iou": 0.28575518969219754
+  },
+  {
+    "gzip_len": 150,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 955,
+    "name": "test_normal_00783",
+    "iou": 0.2465978831272792
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 483,
+    "name": "test_normal_00784",
+    "iou": 0.3596119114620522
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 672,
+    "name": "test_normal_00785",
+    "iou": 0.3037737904983292
+  },
+  {
+    "gzip_len": 82,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 435,
+    "name": "test_normal_00786",
+    "iou": 0.31838980596582683
+  },
+  {
+    "gzip_len": 95,
+    "theory_bits": 462,
+    "dof": 63,
+    "residual_entropy": 3037,
+    "name": "test_normal_00787",
+    "iou": 0.2483736568964257
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1524,
+    "name": "test_normal_00788",
+    "iou": 0.3065921492694948
+  },
+  {
+    "gzip_len": 252,
+    "theory_bits": 1560,
+    "dof": 227,
+    "residual_entropy": 1442,
+    "name": "test_normal_00789",
+    "iou": 0.2520005146018268
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 734,
+    "name": "test_normal_00790",
+    "iou": 0.30763877132592216
+  },
+  {
+    "gzip_len": 147,
+    "theory_bits": 724,
+    "dof": 103,
+    "residual_entropy": 1224,
+    "name": "test_normal_00791",
+    "iou": 0.341340111163869
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 1210,
+    "dof": 165,
+    "residual_entropy": 706,
+    "name": "test_normal_00792",
+    "iou": 0.3087371293142937
+  },
+  {
+    "gzip_len": 131,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 694,
+    "name": "test_normal_00793",
+    "iou": 0.23021764652758964
+  },
+  {
+    "gzip_len": 117,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 704,
+    "name": "test_normal_00794",
+    "iou": 0.30957992513517263
+  },
+  {
+    "gzip_len": 186,
+    "theory_bits": 996,
+    "dof": 137,
+    "residual_entropy": 1152,
+    "name": "test_normal_00795",
+    "iou": 0.27025151362864047
+  },
+  {
+    "gzip_len": 296,
+    "theory_bits": 1928,
+    "dof": 285,
+    "residual_entropy": 2578,
+    "name": "test_normal_00796",
+    "iou": 0.2538940459868288
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 666,
+    "name": "test_normal_00797",
+    "iou": 0.30622848332523706
+  },
+  {
+    "gzip_len": 252,
+    "theory_bits": 1644,
+    "dof": 231,
+    "residual_entropy": 1573,
+    "name": "test_normal_00798",
+    "iou": 0.23330077835982124
+  },
+  {
+    "gzip_len": 259,
+    "theory_bits": 1592,
+    "dof": 235,
+    "residual_entropy": 1982,
+    "name": "test_normal_00799",
+    "iou": 0.23440712816997944
+  },
+  {
+    "gzip_len": 130,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 5513,
+    "name": "test_normal_00800",
+    "iou": 0.19835651074589128
+  },
+  {
+    "gzip_len": 288,
+    "theory_bits": 1882,
+    "dof": 265,
+    "residual_entropy": 2032,
+    "name": "test_normal_00801",
+    "iou": 0.3089047812671913
+  },
+  {
+    "gzip_len": 264,
+    "theory_bits": 1642,
+    "dof": 239,
+    "residual_entropy": 1981,
+    "name": "test_normal_00802",
+    "iou": 0.26951231575823525
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 464,
+    "name": "test_normal_00803",
+    "iou": 0.4297775760326827
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 606,
+    "name": "test_normal_00804",
+    "iou": 0.3124542920957445
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 727,
+    "name": "test_normal_00805",
+    "iou": 0.31914622220332495
+  },
+  {
+    "gzip_len": 134,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 984,
+    "name": "test_normal_00806",
+    "iou": 0.2964269435801906
+  },
+  {
+    "gzip_len": 248,
+    "theory_bits": 1526,
+    "dof": 227,
+    "residual_entropy": 1908,
+    "name": "test_normal_00807",
+    "iou": 0.23711582259162733
+  },
+  {
+    "gzip_len": 257,
+    "theory_bits": 1718,
+    "dof": 241,
+    "residual_entropy": 1525,
+    "name": "test_normal_00808",
+    "iou": 0.29703309443507586
+  },
+  {
+    "gzip_len": 214,
+    "theory_bits": 1314,
+    "dof": 191,
+    "residual_entropy": 1527,
+    "name": "test_normal_00809",
+    "iou": 0.28667919354019605
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 671,
+    "name": "test_normal_00810",
+    "iou": 0.2777105046922977
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 740,
+    "dof": 107,
+    "residual_entropy": 3584,
+    "name": "test_normal_00811",
+    "iou": 0.14155299895897286
+  },
+  {
+    "gzip_len": 180,
+    "theory_bits": 962,
+    "dof": 137,
+    "residual_entropy": 1179,
+    "name": "test_normal_00812",
+    "iou": 0.2923422299825393
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 703,
+    "name": "test_normal_00813",
+    "iou": 0.2839076589216897
+  },
+  {
+    "gzip_len": 89,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 705,
+    "name": "test_normal_00814",
+    "iou": 0.26387891226269883
+  },
+  {
+    "gzip_len": 175,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1200,
+    "name": "test_normal_00815",
+    "iou": 0.17663922793074086
+  },
+  {
+    "gzip_len": 106,
+    "theory_bits": 314,
+    "dof": 43,
+    "residual_entropy": 3965,
+    "name": "test_normal_00816",
+    "iou": 0.18718125430737423
+  },
+  {
+    "gzip_len": 167,
+    "theory_bits": 922,
+    "dof": 127,
+    "residual_entropy": 1028,
+    "name": "test_normal_00817",
+    "iou": 0.299178582293885
+  },
+  {
+    "gzip_len": 311,
+    "theory_bits": 1920,
+    "dof": 283,
+    "residual_entropy": 1963,
+    "name": "test_normal_00818",
+    "iou": 0.25030298872653267
+  },
+  {
+    "gzip_len": 164,
+    "theory_bits": 1572,
+    "dof": 213,
+    "residual_entropy": 1158,
+    "name": "test_normal_00819",
+    "iou": 0.36544631235448327
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 827,
+    "name": "test_normal_00820",
+    "iou": 0.294389560109472
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 559,
+    "name": "test_normal_00821",
+    "iou": 0.28855250709555347
+  },
+  {
+    "gzip_len": 150,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 908,
+    "name": "test_normal_00822",
+    "iou": 0.20408045756400905
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 774,
+    "dof": 107,
+    "residual_entropy": 1913,
+    "name": "test_normal_00823",
+    "iou": 0.2025457851669048
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 807,
+    "name": "test_normal_00824",
+    "iou": 0.25201391645457305
+  },
+  {
+    "gzip_len": 238,
+    "theory_bits": 1392,
+    "dof": 199,
+    "residual_entropy": 1808,
+    "name": "test_normal_00825",
+    "iou": 0.21729766198718115
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 825,
+    "name": "test_normal_00827",
+    "iou": 0.2596374369303791
+  },
+  {
+    "gzip_len": 235,
+    "theory_bits": 1388,
+    "dof": 201,
+    "residual_entropy": 2068,
+    "name": "test_normal_00828",
+    "iou": 0.3469084992343032
+  },
+  {
+    "gzip_len": 261,
+    "theory_bits": 1666,
+    "dof": 245,
+    "residual_entropy": 1938,
+    "name": "test_normal_00829",
+    "iou": 0.2513255302120848
+  },
+  {
+    "gzip_len": 133,
+    "theory_bits": 732,
+    "dof": 105,
+    "residual_entropy": 898,
+    "name": "test_normal_00830",
+    "iou": 0.2501799752354076
+  },
+  {
+    "gzip_len": 148,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 678,
+    "name": "test_normal_00831",
+    "iou": 0.29127958639631635
+  },
+  {
+    "gzip_len": 176,
+    "theory_bits": 1136,
+    "dof": 155,
+    "residual_entropy": 917,
+    "name": "test_normal_00832",
+    "iou": 0.4043186023091876
+  },
+  {
+    "gzip_len": 179,
+    "theory_bits": 1070,
+    "dof": 147,
+    "residual_entropy": 1044,
+    "name": "test_normal_00833",
+    "iou": 0.3429590017825312
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 740,
+    "dof": 113,
+    "residual_entropy": 2453,
+    "name": "test_normal_00834",
+    "iou": 0.24023722627737226
+  },
+  {
+    "gzip_len": 138,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 954,
+    "name": "test_normal_00835",
+    "iou": 0.2504893403163519
+  },
+  {
+    "gzip_len": 126,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 686,
+    "name": "test_normal_00836",
+    "iou": 0.402095466324853
+  },
+  {
+    "gzip_len": 161,
+    "theory_bits": 958,
+    "dof": 131,
+    "residual_entropy": 1056,
+    "name": "test_normal_00837",
+    "iou": 0.300422044915437
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 665,
+    "name": "test_normal_00838",
+    "iou": 0.25781627719580985
+  },
+  {
+    "gzip_len": 142,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 814,
+    "name": "test_normal_00839",
+    "iou": 0.2808686389205554
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 602,
+    "name": "test_normal_00840",
+    "iou": 0.33329446517412936
+  },
+  {
+    "gzip_len": 217,
+    "theory_bits": 1464,
+    "dof": 203,
+    "residual_entropy": 1507,
+    "name": "test_normal_00841",
+    "iou": 0.2707996622844048
+  },
+  {
+    "gzip_len": 130,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 768,
+    "name": "test_normal_00842",
+    "iou": 0.2280427465190281
+  },
+  {
+    "gzip_len": 120,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 798,
+    "name": "test_normal_00843",
+    "iou": 0.30876102383582676
+  },
+  {
+    "gzip_len": 279,
+    "theory_bits": 1790,
+    "dof": 259,
+    "residual_entropy": 2077,
+    "name": "test_normal_00845",
+    "iou": 0.323618809225818
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 814,
+    "dof": 117,
+    "residual_entropy": 792,
+    "name": "test_normal_00846",
+    "iou": 0.32547644556994904
+  },
+  {
+    "gzip_len": 95,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 405,
+    "name": "test_normal_00847",
+    "iou": 0.3999218248317838
+  },
+  {
+    "gzip_len": 107,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 614,
+    "name": "test_normal_00848",
+    "iou": 0.24110154070120102
+  },
+  {
+    "gzip_len": 257,
+    "theory_bits": 1634,
+    "dof": 237,
+    "residual_entropy": 1886,
+    "name": "test_normal_00849",
+    "iou": 0.19853807016374503
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 685,
+    "name": "test_normal_00850",
+    "iou": 0.3475828559966122
+  },
+  {
+    "gzip_len": 248,
+    "theory_bits": 1556,
+    "dof": 219,
+    "residual_entropy": 1814,
+    "name": "test_normal_00851",
+    "iou": 0.49124851052561896
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 634,
+    "name": "test_normal_00852",
+    "iou": 0.3925721443815533
+  },
+  {
+    "gzip_len": 133,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1024,
+    "name": "test_normal_00853",
+    "iou": 0.18154348058615893
+  },
+  {
+    "gzip_len": 147,
+    "theory_bits": 1004,
+    "dof": 139,
+    "residual_entropy": 735,
+    "name": "test_normal_00854",
+    "iou": 0.36930879924510496
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 614,
+    "name": "test_normal_00855",
+    "iou": 0.30113147091218584
+  },
+  {
+    "gzip_len": 154,
+    "theory_bits": 1506,
+    "dof": 205,
+    "residual_entropy": 691,
+    "name": "test_normal_00856",
+    "iou": 0.29006934671662793
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 946,
+    "dof": 133,
+    "residual_entropy": 971,
+    "name": "test_normal_00857",
+    "iou": 0.33184088169450665
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 820,
+    "name": "test_normal_00858",
+    "iou": 0.17633942270318925
+  },
+  {
+    "gzip_len": 138,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 858,
+    "name": "test_normal_00859",
+    "iou": 0.33011292996270203
+  },
+  {
+    "gzip_len": 167,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 1076,
+    "name": "test_normal_00860",
+    "iou": 0.17158893884627818
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 712,
+    "name": "test_normal_00861",
+    "iou": 0.25945751683437995
+  },
+  {
+    "gzip_len": 256,
+    "theory_bits": 1636,
+    "dof": 229,
+    "residual_entropy": 1981,
+    "name": "test_normal_00862",
+    "iou": 0.2612565575197036
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 870,
+    "name": "test_normal_00863",
+    "iou": 0.2605259572148794
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 766,
+    "dof": 105,
+    "residual_entropy": 1101,
+    "name": "test_normal_00864",
+    "iou": 0.26848301927835333
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 4228,
+    "name": "test_normal_00865",
+    "iou": 0.1660107223651182
+  },
+  {
+    "gzip_len": 206,
+    "theory_bits": 1328,
+    "dof": 181,
+    "residual_entropy": 1639,
+    "name": "test_normal_00866",
+    "iou": 0.3380968114984305
+  },
+  {
+    "gzip_len": 264,
+    "theory_bits": 1718,
+    "dof": 241,
+    "residual_entropy": 2055,
+    "name": "test_normal_00867",
+    "iou": 0.2958442530887308
+  },
+  {
+    "gzip_len": 269,
+    "theory_bits": 1782,
+    "dof": 257,
+    "residual_entropy": 1891,
+    "name": "test_normal_00868",
+    "iou": 0.23793022589302
+  },
+  {
+    "gzip_len": 97,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 775,
+    "name": "test_normal_00869",
+    "iou": 0.2495198375679087
+  },
+  {
+    "gzip_len": 153,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 903,
+    "name": "test_normal_00870",
+    "iou": 0.2591921560268571
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 727,
+    "name": "test_normal_00871",
+    "iou": 0.2662341587250418
+  },
+  {
+    "gzip_len": 271,
+    "theory_bits": 1710,
+    "dof": 239,
+    "residual_entropy": 1970,
+    "name": "test_normal_00872",
+    "iou": 0.22023229256608082
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 773,
+    "name": "test_normal_00873",
+    "iou": 0.3471688311688312
+  },
+  {
+    "gzip_len": 127,
+    "theory_bits": 766,
+    "dof": 105,
+    "residual_entropy": 748,
+    "name": "test_normal_00874",
+    "iou": 0.36294367896374374
+  },
+  {
+    "gzip_len": 273,
+    "theory_bits": 1846,
+    "dof": 273,
+    "residual_entropy": 2139,
+    "name": "test_normal_00875",
+    "iou": 0.3467628227353628
+  },
+  {
+    "gzip_len": 140,
+    "theory_bits": 848,
+    "dof": 117,
+    "residual_entropy": 1754,
+    "name": "test_normal_00877",
+    "iou": 0.1652594356642852
+  },
+  {
+    "gzip_len": 196,
+    "theory_bits": 1118,
+    "dof": 159,
+    "residual_entropy": 1342,
+    "name": "test_normal_00878",
+    "iou": 0.2836359503310317
+  },
+  {
+    "gzip_len": 248,
+    "theory_bits": 1528,
+    "dof": 219,
+    "residual_entropy": 1888,
+    "name": "test_normal_00879",
+    "iou": 0.24772732399449596
+  },
+  {
+    "gzip_len": 84,
+    "theory_bits": 314,
+    "dof": 43,
+    "residual_entropy": 4020,
+    "name": "test_normal_00880",
+    "iou": 0.10304063049150647
+  },
+  {
+    "gzip_len": 99,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 434,
+    "name": "test_normal_00881",
+    "iou": 0.38268029293723366
+  },
+  {
+    "gzip_len": 192,
+    "theory_bits": 1162,
+    "dof": 165,
+    "residual_entropy": 1296,
+    "name": "test_normal_00882",
+    "iou": 0.2324243345347171
+  },
+  {
+    "gzip_len": 152,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 709,
+    "name": "test_normal_00883",
+    "iou": 0.3410876132930514
+  },
+  {
+    "gzip_len": 256,
+    "theory_bits": 1692,
+    "dof": 243,
+    "residual_entropy": 1773,
+    "name": "test_normal_00884",
+    "iou": 0.2988699735837981
+  },
+  {
+    "gzip_len": 178,
+    "theory_bits": 1350,
+    "dof": 183,
+    "residual_entropy": 970,
+    "name": "test_normal_00885",
+    "iou": 0.3033888241374002
+  },
+  {
+    "gzip_len": 98,
+    "theory_bits": 388,
+    "dof": 53,
+    "residual_entropy": 4353,
+    "name": "test_normal_00886",
+    "iou": 0.1690803084446116
+  },
+  {
+    "gzip_len": 160,
+    "theory_bits": 884,
+    "dof": 121,
+    "residual_entropy": 1685,
+    "name": "test_normal_00887",
+    "iou": 0.3191183404054691
+  },
+  {
+    "gzip_len": 140,
+    "theory_bits": 724,
+    "dof": 103,
+    "residual_entropy": 1077,
+    "name": "test_normal_00888",
+    "iou": 0.12851951428487016
+  },
+  {
+    "gzip_len": 344,
+    "theory_bits": 2362,
+    "dof": 345,
+    "residual_entropy": 2540,
+    "name": "test_normal_00889",
+    "iou": 0.2899170901310511
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 3432,
+    "name": "test_normal_00890",
+    "iou": 0.21232523579898704
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 958,
+    "dof": 131,
+    "residual_entropy": 1550,
+    "name": "test_normal_00891",
+    "iou": 0.30147712730191095
+  },
+  {
+    "gzip_len": 165,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 1230,
+    "name": "test_normal_00892",
+    "iou": 0.34605962836828585
+  },
+  {
+    "gzip_len": 116,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 669,
+    "name": "test_normal_00893",
+    "iou": 0.3086656014269258
+  },
+  {
+    "gzip_len": 123,
+    "theory_bits": 848,
+    "dof": 117,
+    "residual_entropy": 680,
+    "name": "test_normal_00894",
+    "iou": 0.3465877780678094
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 638,
+    "name": "test_normal_00895",
+    "iou": 0.24723649672816
+  },
+  {
+    "gzip_len": 154,
+    "theory_bits": 774,
+    "dof": 107,
+    "residual_entropy": 1173,
+    "name": "test_normal_00896",
+    "iou": 0.36126808318264014
+  },
+  {
+    "gzip_len": 139,
+    "theory_bits": 1032,
+    "dof": 141,
+    "residual_entropy": 1126,
+    "name": "test_normal_00897",
+    "iou": 0.10773305922353127
+  },
+  {
+    "gzip_len": 111,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 612,
+    "name": "test_normal_00898",
+    "iou": 0.5434146610730846
+  },
+  {
+    "gzip_len": 126,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 710,
+    "name": "test_normal_00899",
+    "iou": 0.20021858587085217
+  },
+  {
+    "gzip_len": 87,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 471,
+    "name": "test_normal_00900",
+    "iou": 0.31174758943344555
+  },
+  {
+    "gzip_len": 241,
+    "theory_bits": 1648,
+    "dof": 229,
+    "residual_entropy": 1413,
+    "name": "test_normal_00901",
+    "iou": 0.294901177698609
+  },
+  {
+    "gzip_len": 161,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 1065,
+    "name": "test_normal_00902",
+    "iou": 0.28458574181117535
+  },
+  {
+    "gzip_len": 168,
+    "theory_bits": 1132,
+    "dof": 155,
+    "residual_entropy": 1248,
+    "name": "test_normal_00903",
+    "iou": 0.2860518674276559
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 772,
+    "name": "test_normal_00904",
+    "iou": 0.3471675299423212
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 706,
+    "name": "test_normal_00905",
+    "iou": 0.3285125189905886
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 567,
+    "name": "test_normal_00906",
+    "iou": 0.40422269647556097
+  },
+  {
+    "gzip_len": 249,
+    "theory_bits": 1502,
+    "dof": 221,
+    "residual_entropy": 1849,
+    "name": "test_normal_00907",
+    "iou": 0.269585067812542
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 774,
+    "dof": 107,
+    "residual_entropy": 4127,
+    "name": "test_normal_00908",
+    "iou": 0.17207122296660468
+  },
+  {
+    "gzip_len": 173,
+    "theory_bits": 922,
+    "dof": 127,
+    "residual_entropy": 2748,
+    "name": "test_normal_00909",
+    "iou": 0.2587437635921709
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 3128,
+    "name": "test_normal_00910",
+    "iou": 0.1749669986799472
+  },
+  {
+    "gzip_len": 323,
+    "theory_bits": 2062,
+    "dof": 297,
+    "residual_entropy": 2402,
+    "name": "test_normal_00911",
+    "iou": 0.27647058823529413
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 750,
+    "name": "test_normal_00912",
+    "iou": 0.42946799777560046
+  },
+  {
+    "gzip_len": 117,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 825,
+    "name": "test_normal_00913",
+    "iou": 0.27109475348285744
+  },
+  {
+    "gzip_len": 316,
+    "theory_bits": 2274,
+    "dof": 329,
+    "residual_entropy": 2153,
+    "name": "test_normal_00914",
+    "iou": 0.31335436382754994
+  },
+  {
+    "gzip_len": 135,
+    "theory_bits": 762,
+    "dof": 105,
+    "residual_entropy": 1621,
+    "name": "test_normal_00915",
+    "iou": 0.19611719025767738
+  },
+  {
+    "gzip_len": 243,
+    "theory_bits": 1576,
+    "dof": 231,
+    "residual_entropy": 1519,
+    "name": "test_normal_00916",
+    "iou": 0.2500314869392176
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 740,
+    "name": "test_normal_00917",
+    "iou": 0.31823574026176077
+  },
+  {
+    "gzip_len": 127,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 931,
+    "name": "test_normal_00918",
+    "iou": 0.35504393897482817
+  },
+  {
+    "gzip_len": 108,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 794,
+    "name": "test_normal_00919",
+    "iou": 0.14778290993071594
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 880,
+    "dof": 125,
+    "residual_entropy": 952,
+    "name": "test_normal_00920",
+    "iou": 0.379375
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 887,
+    "name": "test_normal_00921",
+    "iou": 0.28244897959183674
+  },
+  {
+    "gzip_len": 168,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 646,
+    "name": "test_normal_00922",
+    "iou": 0.3381058217466963
+  },
+  {
+    "gzip_len": 161,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1030,
+    "name": "test_normal_00923",
+    "iou": 0.2043374452845205
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 663,
+    "name": "test_normal_00924",
+    "iou": 0.29350900699717136
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 881,
+    "name": "test_normal_00925",
+    "iou": 0.2599706102245482
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 930,
+    "name": "test_normal_00926",
+    "iou": 0.3011939983093829
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 700,
+    "name": "test_normal_00927",
+    "iou": 0.26503271557553826
+  },
+  {
+    "gzip_len": 120,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 755,
+    "name": "test_normal_00928",
+    "iou": 0.24537156720424763
+  },
+  {
+    "gzip_len": 283,
+    "theory_bits": 1748,
+    "dof": 257,
+    "residual_entropy": 2260,
+    "name": "test_normal_00929",
+    "iou": 0.22631685884085945
+  },
+  {
+    "gzip_len": 143,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 1003,
+    "name": "test_normal_00930",
+    "iou": 0.20926180651077486
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 734,
+    "name": "test_normal_00931",
+    "iou": 0.2896779617934028
+  },
+  {
+    "gzip_len": 288,
+    "theory_bits": 1692,
+    "dof": 251,
+    "residual_entropy": 1814,
+    "name": "test_normal_00932",
+    "iou": 0.17057384872345502
+  },
+  {
+    "gzip_len": 127,
+    "theory_bits": 790,
+    "dof": 111,
+    "residual_entropy": 807,
+    "name": "test_normal_00933",
+    "iou": 0.4895895981899934
+  },
+  {
+    "gzip_len": 262,
+    "theory_bits": 1676,
+    "dof": 239,
+    "residual_entropy": 1713,
+    "name": "test_normal_00934",
+    "iou": 0.26347596048831395
+  },
+  {
+    "gzip_len": 270,
+    "theory_bits": 1668,
+    "dof": 237,
+    "residual_entropy": 1870,
+    "name": "test_normal_00935",
+    "iou": 0.24959808820334564
+  },
+  {
+    "gzip_len": 106,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 497,
+    "name": "test_normal_00936",
+    "iou": 0.3071062408879274
+  },
+  {
+    "gzip_len": 99,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 530,
+    "name": "test_normal_00937",
+    "iou": 0.31573463007988883
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 467,
+    "name": "test_normal_00938",
+    "iou": 0.19852645140510508
+  },
+  {
+    "gzip_len": 97,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 1789,
+    "name": "test_normal_00939",
+    "iou": 0.2038249739544575
+  },
+  {
+    "gzip_len": 154,
+    "theory_bits": 996,
+    "dof": 137,
+    "residual_entropy": 661,
+    "name": "test_normal_00940",
+    "iou": 0.311841640155532
+  },
+  {
+    "gzip_len": 156,
+    "theory_bits": 906,
+    "dof": 129,
+    "residual_entropy": 1162,
+    "name": "test_normal_00941",
+    "iou": 0.1592277198649244
+  },
+  {
+    "gzip_len": 155,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1232,
+    "name": "test_normal_00942",
+    "iou": 0.22902044552944767
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 572,
+    "dof": 83,
+    "residual_entropy": 2252,
+    "name": "test_normal_00943",
+    "iou": 0.24902233711142044
+  },
+  {
+    "gzip_len": 167,
+    "theory_bits": 1086,
+    "dof": 151,
+    "residual_entropy": 981,
+    "name": "test_normal_00944",
+    "iou": 0.14751914751914752
+  },
+  {
+    "gzip_len": 121,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 697,
+    "name": "test_normal_00945",
+    "iou": 0.3190171075725856
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 2784,
+    "name": "test_normal_00946",
+    "iou": 0.3536647306936378
+  },
+  {
+    "gzip_len": 246,
+    "theory_bits": 1644,
+    "dof": 227,
+    "residual_entropy": 1380,
+    "name": "test_normal_00947",
+    "iou": 0.34458108812793325
+  },
+  {
+    "gzip_len": 188,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 1133,
+    "name": "test_normal_00948",
+    "iou": 0.1598765864946357
+  },
+  {
+    "gzip_len": 166,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 761,
+    "name": "test_normal_00949",
+    "iou": 0.33802198574087733
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 762,
+    "dof": 105,
+    "residual_entropy": 1065,
+    "name": "test_normal_00950",
+    "iou": 0.3054968287526427
+  },
+  {
+    "gzip_len": 125,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 599,
+    "name": "test_normal_00951",
+    "iou": 0.2428990970456737
+  },
+  {
+    "gzip_len": 232,
+    "theory_bits": 1470,
+    "dof": 213,
+    "residual_entropy": 1513,
+    "name": "test_normal_00952",
+    "iou": 0.3089574898785425
+  },
+  {
+    "gzip_len": 255,
+    "theory_bits": 1716,
+    "dof": 249,
+    "residual_entropy": 2020,
+    "name": "test_normal_00953",
+    "iou": 0.307554235823343
+  },
+  {
+    "gzip_len": 98,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 546,
+    "name": "test_normal_00954",
+    "iou": 0.3200562206661145
+  },
+  {
+    "gzip_len": 140,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 684,
+    "name": "test_normal_00955",
+    "iou": 0.1624996968741664
+  },
+  {
+    "gzip_len": 186,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1087,
+    "name": "test_normal_00956",
+    "iou": 0.17279847477714227
+  },
+  {
+    "gzip_len": 117,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 735,
+    "name": "test_normal_00957",
+    "iou": 0.32518048650399073
+  },
+  {
+    "gzip_len": 235,
+    "theory_bits": 1648,
+    "dof": 249,
+    "residual_entropy": 1474,
+    "name": "test_normal_00958",
+    "iou": 0.33497008557194957
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 1718,
+    "name": "test_normal_00959",
+    "iou": 0.27617795911962023
+  },
+  {
+    "gzip_len": 120,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 609,
+    "name": "test_normal_00960",
+    "iou": 0.3170862842522897
+  },
+  {
+    "gzip_len": 98,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 574,
+    "name": "test_normal_00961",
+    "iou": 0.3623275105687166
+  },
+  {
+    "gzip_len": 218,
+    "theory_bits": 1216,
+    "dof": 175,
+    "residual_entropy": 1584,
+    "name": "test_normal_00962",
+    "iou": 0.3060133076301225
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 1014,
+    "name": "test_normal_00963",
+    "iou": 0.34693365137153975
+  },
+  {
+    "gzip_len": 142,
+    "theory_bits": 1276,
+    "dof": 173,
+    "residual_entropy": 792,
+    "name": "test_normal_00964",
+    "iou": 0.23862523187227747
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 1058,
+    "name": "test_normal_00965",
+    "iou": 0.23264944275582575
+  },
+  {
+    "gzip_len": 137,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 771,
+    "name": "test_normal_00966",
+    "iou": 0.27352673807359396
+  },
+  {
+    "gzip_len": 143,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 1620,
+    "name": "test_normal_00967",
+    "iou": 0.43760056791292
+  },
+  {
+    "gzip_len": 235,
+    "theory_bits": 1744,
+    "dof": 239,
+    "residual_entropy": 1418,
+    "name": "test_normal_00968",
+    "iou": 0.30291688177594217
+  },
+  {
+    "gzip_len": 101,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 651,
+    "name": "test_normal_00969",
+    "iou": 0.3646761108492321
+  },
+  {
+    "gzip_len": 109,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 674,
+    "name": "test_normal_00970",
+    "iou": 0.15399175285608058
+  },
+  {
+    "gzip_len": 171,
+    "theory_bits": 1032,
+    "dof": 141,
+    "residual_entropy": 1768,
+    "name": "test_normal_00971",
+    "iou": 0.7061426895595606
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 1202,
+    "dof": 163,
+    "residual_entropy": 849,
+    "name": "test_normal_00972",
+    "iou": 0.2828093023255814
+  },
+  {
+    "gzip_len": 157,
+    "theory_bits": 1306,
+    "dof": 179,
+    "residual_entropy": 896,
+    "name": "test_normal_00973",
+    "iou": 0.31709971980890567
+  },
+  {
+    "gzip_len": 286,
+    "theory_bits": 1896,
+    "dof": 277,
+    "residual_entropy": 2364,
+    "name": "test_normal_00974",
+    "iou": 0.3015800203873598
+  },
+  {
+    "gzip_len": 229,
+    "theory_bits": 1550,
+    "dof": 211,
+    "residual_entropy": 1932,
+    "name": "test_normal_00975",
+    "iou": 0.4126473283744325
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 3694,
+    "name": "test_normal_00976",
+    "iou": 0.20794213783990542
+  },
+  {
+    "gzip_len": 146,
+    "theory_bits": 766,
+    "dof": 105,
+    "residual_entropy": 1194,
+    "name": "test_normal_00977",
+    "iou": 0.26774396162850456
+  },
+  {
+    "gzip_len": 109,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 604,
+    "name": "test_normal_00978",
+    "iou": 0.34282784258428406
+  },
+  {
+    "gzip_len": 90,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 3321,
+    "name": "test_normal_00979",
+    "iou": 0.16640149506275728
+  },
+  {
+    "gzip_len": 102,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1897,
+    "name": "test_normal_00980",
+    "iou": 0.18629071689678456
+  },
+  {
+    "gzip_len": 167,
+    "theory_bits": 1044,
+    "dof": 149,
+    "residual_entropy": 2479,
+    "name": "test_normal_00981",
+    "iou": 0.30320417622969265
+  },
+  {
+    "gzip_len": 131,
+    "theory_bits": 716,
+    "dof": 101,
+    "residual_entropy": 820,
+    "name": "test_normal_00982",
+    "iou": 0.20892201901129698
+  },
+  {
+    "gzip_len": 129,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 874,
+    "name": "test_normal_00983",
+    "iou": 0.471814088025507
+  },
+  {
+    "gzip_len": 220,
+    "theory_bits": 1266,
+    "dof": 179,
+    "residual_entropy": 1630,
+    "name": "test_normal_00984",
+    "iou": 0.3333440545495481
+  },
+  {
+    "gzip_len": 119,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 717,
+    "name": "test_normal_00985",
+    "iou": 0.2897238740956782
+  },
+  {
+    "gzip_len": 149,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 976,
+    "name": "test_normal_00986",
+    "iou": 0.36343960506797013
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 848,
+    "dof": 117,
+    "residual_entropy": 1018,
+    "name": "test_normal_00987",
+    "iou": 0.18416906339877454
+  },
+  {
+    "gzip_len": 214,
+    "theory_bits": 1364,
+    "dof": 195,
+    "residual_entropy": 1484,
+    "name": "test_normal_00988",
+    "iou": 0.24870907170519893
+  },
+  {
+    "gzip_len": 185,
+    "theory_bits": 1010,
+    "dof": 139,
+    "residual_entropy": 1876,
+    "name": "test_normal_00989",
+    "iou": 0.4515661728530039
+  },
+  {
+    "gzip_len": 233,
+    "theory_bits": 1578,
+    "dof": 223,
+    "residual_entropy": 1674,
+    "name": "test_normal_00990",
+    "iou": 0.33728682364103973
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 754,
+    "name": "test_normal_00991",
+    "iou": 0.12025332749787607
+  },
+  {
+    "gzip_len": 186,
+    "theory_bits": 1180,
+    "dof": 161,
+    "residual_entropy": 1786,
+    "name": "test_normal_00992",
+    "iou": 0.43746024783419235
+  },
+  {
+    "gzip_len": 105,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1865,
+    "name": "test_normal_00993",
+    "iou": 0.27904160762591784
+  },
+  {
+    "gzip_len": 155,
+    "theory_bits": 1498,
+    "dof": 203,
+    "residual_entropy": 693,
+    "name": "test_normal_00994",
+    "iou": 0.3126254467126842
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 622,
+    "name": "test_normal_00995",
+    "iou": 0.2548419218322131
+  },
+  {
+    "gzip_len": 136,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 710,
+    "name": "test_normal_00996",
+    "iou": 0.34601433247810315
+  },
+  {
+    "gzip_len": 345,
+    "theory_bits": 2282,
+    "dof": 345,
+    "residual_entropy": 2862,
+    "name": "test_normal_00997",
+    "iou": 0.24348325633721904
+  },
+  {
+    "gzip_len": 113,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 4990,
+    "name": "test_normal_00998",
+    "iou": 0.16682246630832748
+  },
+  {
+    "gzip_len": 133,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 826,
+    "name": "test_normal_00999",
+    "iou": 0.21383741781231322
+  },
+  {
+    "gzip_len": 111,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 585,
+    "name": "test_normal_01000",
+    "iou": 0.38245807782847513
+  },
+  {
+    "gzip_len": 328,
+    "theory_bits": 2206,
+    "dof": 317,
+    "residual_entropy": 2505,
+    "name": "test_normal_01001",
+    "iou": 0.24816600772447836
+  },
+  {
+    "gzip_len": 94,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1860,
+    "name": "test_normal_01002",
+    "iou": 0.14779137153895686
+  },
+  {
+    "gzip_len": 114,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 520,
+    "name": "test_normal_01003",
+    "iou": 0.33303426471844827
+  },
+  {
+    "gzip_len": 122,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 835,
+    "name": "test_normal_01004",
+    "iou": 0.3867913075148719
+  },
+  {
+    "gzip_len": 174,
+    "theory_bits": 1084,
+    "dof": 149,
+    "residual_entropy": 1774,
+    "name": "test_normal_01005",
+    "iou": 0.2530224694804301
+  },
+  {
+    "gzip_len": 210,
+    "theory_bits": 1108,
+    "dof": 157,
+    "residual_entropy": 1383,
+    "name": "test_normal_01006",
+    "iou": 0.1809155583049799
+  },
+  {
+    "gzip_len": 243,
+    "theory_bits": 1422,
+    "dof": 201,
+    "residual_entropy": 1746,
+    "name": "test_normal_01007",
+    "iou": 0.2598380494218185
+  },
+  {
+    "gzip_len": 141,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1030,
+    "name": "test_normal_01008",
+    "iou": 0.26422774972905816
+  },
+  {
+    "gzip_len": 91,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 3280,
+    "name": "test_normal_01009",
+    "iou": 0.22397697214874748
+  },
+  {
+    "gzip_len": 164,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 801,
+    "name": "test_normal_01010",
+    "iou": 0.32399064286952
+  },
+  {
+    "gzip_len": 128,
+    "theory_bits": 610,
+    "dof": 83,
+    "residual_entropy": 1088,
+    "name": "test_normal_01011",
+    "iou": 0.3185990413834153
+  },
+  {
+    "gzip_len": 145,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 769,
+    "name": "test_normal_01012",
+    "iou": 0.3071959519093102
+  },
+  {
+    "gzip_len": 155,
+    "theory_bits": 914,
+    "dof": 125,
+    "residual_entropy": 1694,
+    "name": "test_normal_01013",
+    "iou": 0.3007958503902972
+  },
+  {
+    "gzip_len": 166,
+    "theory_bits": 1054,
+    "dof": 143,
+    "residual_entropy": 1160,
+    "name": "test_normal_01014",
+    "iou": 0.1427158400452169
+  },
+  {
+    "gzip_len": 115,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 1922,
+    "name": "test_normal_01015",
+    "iou": 0.1960197860347406
+  },
+  {
+    "gzip_len": 151,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 921,
+    "name": "test_normal_01016",
+    "iou": 0.25338673577570975
+  },
+  {
+    "gzip_len": 279,
+    "theory_bits": 1696,
+    "dof": 241,
+    "residual_entropy": 2066,
+    "name": "test_normal_01017",
+    "iou": 0.3655845917352383
+  },
+  {
+    "gzip_len": 139,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 645,
+    "name": "test_normal_01018",
+    "iou": 0.3276135428582897
+  },
+  {
+    "gzip_len": 118,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 544,
+    "name": "test_normal_01019",
+    "iou": 0.34510885744338815
+  },
+  {
+    "gzip_len": 159,
+    "theory_bits": 1026,
+    "dof": 143,
+    "residual_entropy": 1992,
+    "name": "test_normal_01020",
+    "iou": 0.2400144441992497
+  },
+  {
+    "gzip_len": 133,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 584,
+    "name": "test_normal_01021",
+    "iou": 0.3940682338857815
+  },
+  {
+    "gzip_len": 150,
+    "theory_bits": 1402,
+    "dof": 191,
+    "residual_entropy": 1647,
+    "name": "test_normal_01022",
+    "iou": 0.3718437945791726
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 4465,
+    "name": "test_normal_01023",
+    "iou": 0.17887921793937314
+  },
+  {
+    "gzip_len": 266,
+    "theory_bits": 1692,
+    "dof": 243,
+    "residual_entropy": 1632,
+    "name": "test_normal_01024",
+    "iou": 0.18647458983593437
+  },
+  {
+    "gzip_len": 192,
+    "theory_bits": 1036,
+    "dof": 147,
+    "residual_entropy": 1133,
+    "name": "test_normal_01025",
+    "iou": 0.3699231613611416
+  },
+  {
+    "gzip_len": 112,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 647,
+    "name": "test_normal_01026",
+    "iou": 0.2763154434773462
+  },
+  {
+    "gzip_len": 110,
+    "theory_bits": 980,
+    "dof": 133,
+    "residual_entropy": 476,
+    "name": "test_normal_01027",
+    "iou": 0.3107594799331467
+  },
+  {
+    "gzip_len": 111,
+    "theory_bits": 906,
+    "dof": 123,
+    "residual_entropy": 572,
+    "name": "test_normal_01028",
+    "iou": 0.27135624719629164
+  },
+  {
+    "gzip_len": 272,
+    "theory_bits": 1728,
+    "dof": 249,
+    "residual_entropy": 1797,
+    "name": "test_normal_01029",
+    "iou": 0.2850245080108274
+  },
+  {
+    "gzip_len": 87,
+    "theory_bits": 684,
+    "dof": 93,
+    "residual_entropy": 582,
+    "name": "test_normal_01030",
+    "iou": 0.4227776810079545
+  },
+  {
+    "gzip_len": 103,
+    "theory_bits": 832,
+    "dof": 113,
+    "residual_entropy": 443,
+    "name": "test_normal_01031",
+    "iou": 0.3350716774631089
+  },
+  {
+    "gzip_len": 144,
+    "theory_bits": 758,
+    "dof": 103,
+    "residual_entropy": 1321,
+    "name": "test_normal_01032",
+    "iou": 0.0983759701063524
+  },
+  {
+    "gzip_len": 117,
+    "theory_bits": 1128,
+    "dof": 153,
+    "residual_entropy": 667,
+    "name": "test_normal_01033",
+    "iou": 0.3703642623018409
+  },
+  {
+    "gzip_len": 102,
+    "theory_bits": 536,
+    "dof": 73,
+    "residual_entropy": 3411,
+    "name": "test_normal_01034",
+    "iou": 0.20235108803453708
+  }
+]

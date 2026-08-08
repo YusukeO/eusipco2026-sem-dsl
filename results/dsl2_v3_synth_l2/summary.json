@@ -1,0 +1,13 @@
+{
+  "model_dir": "/workspace/binary/checkpoints/qwen3_vl_8b_dsl2_v3_l2/checkpoint-197",
+  "dsl_level": "l2",
+  "data_split": "eval",
+  "num_samples": 300,
+  "exec_rate": 0.9766666666666667,
+  "mean_iou": 0.47602068738381353,
+  "std_iou": 0.13659793145345303,
+  "mean_dice": 0.6339877496668583,
+  "std_dice": 0.12057818221590479,
+  "num_successful": 293,
+  "num_failed": 7
+}

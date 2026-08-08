@@ -1,0 +1,45 @@
+\begin{thebibliography}{10}
+
+\bibitem{rombach2022ldm}
+R.~Rombach, A.~Blattmann, D.~Lorenz, P.~Esser, and B.~Ommer, ``High-resolution image synthesis with latent diffusion models,'' in {\em Proceedings of the {IEEE/CVF} Conference on Computer Vision and Pattern Recognition ({CVPR})}, 2022.
+
+\bibitem{goodfellow2014gan}
+I.~Goodfellow, J.~Pouget-Abadie, M.~Mirza, B.~Xu, D.~Warde-Farley, S.~Ozair, A.~Courville, and Y.~Bengio, ``Generative adversarial nets,'' in {\em Advances in Neural Information Processing Systems ({NeurIPS})}, vol.~27, 2014.
+
+\bibitem{zhao2025chartcoder}
+X.~Zhao {\em et~al.}, ``{ChartCoder}: Advancing multimodal large language model for chart-to-code generation,'' in {\em Proceedings of the Annual Meeting of the Association for Computational Linguistics ({ACL})}, 2025.
+
+\bibitem{beltramelli2018pix2code}
+T.~Beltramelli, ``{pix2code}: Generating code from a graphical user interface screenshot,'' in {\em Proceedings of the {ACM} {SIGCHI} Symposium on Engineering Interactive Computing Systems ({EICS})}, 2018.
+
+\bibitem{reddy2021im2vec}
+P.~Reddy, M.~Gharbi, M.~Lukac, and N.~J. Mitra, ``{Im2Vec}: Synthesizing vector graphics without vector supervision,'' in {\em Proceedings of the {IEEE/CVF} Conference on Computer Vision and Pattern Recognition ({CVPR})}, 2021.
+
+\bibitem{qin2025drawing2cad}
+F.~Qin, S.~Lu, J.~Hou, C.~Wang, M.~Fang, and L.~Liu, ``{Drawing2CAD}: Sequence-to-sequence learning for {CAD} generation from vectorized drawings,'' {\em arXiv preprint arXiv:2508.18733}, 2025.
+
+\bibitem{xie2025text}
+H.~Xie and F.~Ju, ``{Text-to-CadQuery}: A new paradigm for {CAD} generation with scalable large model capabilities,'' {\em arXiv preprint arXiv:2505.06507}, 2025.
+
+\bibitem{tensmeyer2017binarization}
+C.~Tensmeyer and T.~Martinez, ``Document image binarization with fully convolutional neural networks,'' in {\em Proceedings of the International Conference on Document Analysis and Recognition ({ICDAR})}, 2017.
+
+\bibitem{bai2025qwen3vl}
+S.~Bai {\em et~al.}, ``{Qwen3-VL} technical report,'' {\em arXiv preprint arXiv:2511.21631}, 2025.
+
+\bibitem{Fraczek2006EUSIPCO}
+R.~Fraczek and T.~Zielinski, ``Application of advanced image processing techniques to automatic kikuchi lines detection,'' in {\em Proceedings of the European Signal Processing Conference ({EUSIPCO})}, 2006.
+
+\bibitem{huang2021miic}
+L.~Huang {\em et~al.}, ``Joint anomaly detection and inpainting for microscopy images via deep self-supervised learning,'' in {\em Proceedings of the {IEEE} International Conference on Image Processing ({ICIP})}, 2021.
+
+\bibitem{csurka2013bfscore}
+G.~Csurka, D.~Larlus, and F.~Perronnin, ``What is a good evaluation measure for semantic segmentation?,'' in {\em Proceedings of the British Machine Vision Conference ({BMVC})}, 2013.
+
+\bibitem{Pollach2022EUSIPCO}
+M.~Pollach, F.~Schiegg, M.~Ludwig, A.-C. Bette, and A.~Knoll, ``Boundary enhanced semantic segmentation for high resolution electron microscope images,'' in {\em Proceedings of the European Signal Processing Conference ({EUSIPCO})}, 2022.
+
+\bibitem{bastani2018roadtracer}
+F.~Bastani {\em et~al.}, ``{RoadTracer}: Automatic extraction of road networks from aerial images,'' in {\em Proceedings of the {IEEE/CVF} Conference on Computer Vision and Pattern Recognition ({CVPR})}, 2018.
+
+\end{thebibliography}
